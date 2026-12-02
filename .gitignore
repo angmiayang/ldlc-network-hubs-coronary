@@ -1,8 +1,9 @@
 .DS_Store
 __pycache__/
-# outputs written by tables_and_figures/build_tables_and_figures.sh
-tables_and_figures/06_Tables/
-tables_and_figures/02_Supplementary/
-tables_and_figures/05_Figures/Figure_*.png
-tables_and_figures/05_Figures/Figure_*.pdf
-tables_and_figures/05_Figures/figure_data_checks.log
+# outputs written by 04_Tables_and_Figures/build_tables_and_figures.sh
+04_Tables_and_Figures/Output/
+04_Tables_and_Figures/02_Figures/Figure_*.png
+04_Tables_and_Figures/02_Figures/Figure_*.pdf
+04_Tables_and_Figures/02_Figures/figure_data_checks.log
+# outputs written when the analysis steps are re-run
+03_Results/Step_outputs/
