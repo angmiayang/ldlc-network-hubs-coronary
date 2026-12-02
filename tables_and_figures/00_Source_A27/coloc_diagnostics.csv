@@ -1,0 +1,446 @@
+Colocalisation priors and posterior diagnostics
+Scope,"Cohort-level diagnostics, shared-set agreement and locus-level values for controls and loci discussed in the text."
+Data source,"GLGC 2021 European LDL-C excluding UK Biobank, download verified 2026-11-25 UTC."
+Data source,"UKB-TOPMed PheWeb coronary atherosclerosis (phecode 411.4), download verified 2026-11-26 UTC."
+Data source,"FinnGen R13 coronary atherosclerosis (I9_CORATHER), download verified 2026-11-26 UTC."
+Data source,"GENCODE v49 GRCh38 annotation and reference, download verified 2026-11-26 UTC."
+Abbreviations,LDL-C = low-density lipoprotein cholesterol. PP.H3 = posterior probability of distinct signals. PP.H4 = posterior probability of a shared signal.
+Model,Single-variant coloc 5.2.3. Prior p1 = p2 = 10⁻⁴. Primary p12 = 5 × 10⁻⁶. Sensitivity p12 = 10⁻⁵. The colocalisation threshold is PP.H4 ≥ 0.80.
+Case fractions,"PheWeb 20,454/395,109 and FinnGen 67,091/463,134. Quantitative LDL-C standard deviation = 1."
+Direction,Positive aligned coronary log odds and exact lead P < 0.05. Adjusted P < 0.05/266.
+
+Diagnostic group,Coronary cohort,Window half-width in kilobases,Prior setting,Locus ID,Statistic,Value
+Cohort fit summary,FinnGen R13,250,Primary,,Mapped non-control windows with valid fits,271
+Cohort fit summary,FinnGen R13,250,Primary,,Assessable non-control windows,263
+Cohort fit summary,FinnGen R13,250,Primary,,Windows with adjusted priors,1
+Cohort fit summary,FinnGen R13,250,Primary,,Minimum effective p1 among adjusted windows,9.73994350832765e-05
+Cohort fit summary,FinnGen R13,250,Primary,,Maximum effective p1 among adjusted windows,9.73994350832765e-05
+Cohort fit summary,FinnGen R13,250,Primary,,Colocalisation positives,19
+Cohort fit summary,FinnGen R13,250,Primary,,Colocalisation positives in adjusted windows,0
+Cohort fit summary,FinnGen R13,250,Primary,,Colocalisation positives without a regional hit,7
+Cohort fit summary,FinnGen R13,250,Primary,,Regional positives below the PP.H4 threshold,20
+Cohort fit summary,FinnGen R13,250,Primary,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,19
+Cohort fit summary,FinnGen R13,250,Primary,,Assessable windows with adjusted priors,1
+Cohort fit summary,FinnGen R13,500,Primary,,Mapped non-control windows with valid fits,271
+Cohort fit summary,FinnGen R13,500,Primary,,Assessable non-control windows,263
+Cohort fit summary,FinnGen R13,500,Primary,,Windows with adjusted priors,4
+Cohort fit summary,FinnGen R13,500,Primary,,Minimum effective p1 among adjusted windows,5.73131591013297e-05
+Cohort fit summary,FinnGen R13,500,Primary,,Maximum effective p1 among adjusted windows,9.85027580772262e-05
+Cohort fit summary,FinnGen R13,500,Primary,,Colocalisation positives,18
+Cohort fit summary,FinnGen R13,500,Primary,,Colocalisation positives in adjusted windows,0
+Cohort fit summary,FinnGen R13,500,Primary,,Colocalisation positives without a regional hit,7
+Cohort fit summary,FinnGen R13,500,Primary,,Regional positives below the PP.H4 threshold,25
+Cohort fit summary,FinnGen R13,500,Primary,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,23
+Cohort fit summary,FinnGen R13,500,Primary,,Assessable windows with adjusted priors,4
+Cohort fit summary,PheWeb 411.4,250,Primary,,Mapped non-control windows with valid fits,271
+Cohort fit summary,PheWeb 411.4,250,Primary,,Assessable non-control windows,266
+Cohort fit summary,PheWeb 411.4,250,Primary,,Windows with adjusted priors,0
+Cohort fit summary,PheWeb 411.4,250,Primary,,Minimum effective p1 among adjusted windows,
+Cohort fit summary,PheWeb 411.4,250,Primary,,Maximum effective p1 among adjusted windows,
+Cohort fit summary,PheWeb 411.4,250,Primary,,Colocalisation positives,19
+Cohort fit summary,PheWeb 411.4,250,Primary,,Colocalisation positives in adjusted windows,0
+Cohort fit summary,PheWeb 411.4,250,Primary,,Colocalisation positives without a regional hit,9
+Cohort fit summary,PheWeb 411.4,250,Primary,,Regional positives below the PP.H4 threshold,4
+Cohort fit summary,PheWeb 411.4,250,Primary,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,3
+Cohort fit summary,PheWeb 411.4,250,Primary,,Assessable windows with adjusted priors,0
+Cohort fit summary,PheWeb 411.4,500,Primary,,Mapped non-control windows with valid fits,271
+Cohort fit summary,PheWeb 411.4,500,Primary,,Assessable non-control windows,266
+Cohort fit summary,PheWeb 411.4,500,Primary,,Windows with adjusted priors,77
+Cohort fit summary,PheWeb 411.4,500,Primary,,Minimum effective p1 among adjusted windows,5.60632393339687e-05
+Cohort fit summary,PheWeb 411.4,500,Primary,,Maximum effective p1 among adjusted windows,9.99700089973008e-05
+Cohort fit summary,PheWeb 411.4,500,Primary,,Colocalisation positives,19
+Cohort fit summary,PheWeb 411.4,500,Primary,,Colocalisation positives in adjusted windows,8
+Cohort fit summary,PheWeb 411.4,500,Primary,,Colocalisation positives without a regional hit,9
+Cohort fit summary,PheWeb 411.4,500,Primary,,Regional positives below the PP.H4 threshold,4
+Cohort fit summary,PheWeb 411.4,500,Primary,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,3
+Cohort fit summary,PheWeb 411.4,500,Primary,,Assessable windows with adjusted priors,75
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Mapped non-control windows with valid fits,271
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Assessable non-control windows,263
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Windows with adjusted priors,1
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Minimum effective p1 among adjusted windows,9.73994350832765e-05
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Maximum effective p1 among adjusted windows,9.73994350832765e-05
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Colocalisation positives,25
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Colocalisation positives in adjusted windows,0
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Colocalisation positives without a regional hit,12
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Regional positives below the PP.H4 threshold,19
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,19
+Cohort fit summary,FinnGen R13,250,Sensitivity,,Assessable windows with adjusted priors,1
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Mapped non-control windows with valid fits,271
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Assessable non-control windows,263
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Windows with adjusted priors,4
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Minimum effective p1 among adjusted windows,5.73131591013297e-05
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Maximum effective p1 among adjusted windows,9.85027580772262e-05
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Colocalisation positives,23
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Colocalisation positives in adjusted windows,0
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Colocalisation positives without a regional hit,10
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Regional positives below the PP.H4 threshold,23
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,23
+Cohort fit summary,FinnGen R13,500,Sensitivity,,Assessable windows with adjusted priors,4
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Mapped non-control windows with valid fits,271
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Assessable non-control windows,266
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Windows with adjusted priors,0
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Minimum effective p1 among adjusted windows,
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Maximum effective p1 among adjusted windows,
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Colocalisation positives,20
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Colocalisation positives in adjusted windows,0
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Colocalisation positives without a regional hit,10
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Regional positives below the PP.H4 threshold,4
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,3
+Cohort fit summary,PheWeb 411.4,250,Sensitivity,,Assessable windows with adjusted priors,0
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Mapped non-control windows with valid fits,271
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Assessable non-control windows,266
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Windows with adjusted priors,77
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Minimum effective p1 among adjusted windows,5.60632393339687e-05
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Maximum effective p1 among adjusted windows,9.99700089973008e-05
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Colocalisation positives,20
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Colocalisation positives in adjusted windows,8
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Colocalisation positives without a regional hit,10
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Regional positives below the PP.H4 threshold,4
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Regional positives below the PP.H4 threshold with PP.H3 > 0.50,3
+Cohort fit summary,PheWeb 411.4,500,Sensitivity,,Assessable windows with adjusted priors,75
+Shared-set agreement,PheWeb and FinnGen,250,Primary,,Shared loci with valid fits in both cohorts,261
+Shared-set agreement,PheWeb and FinnGen,250,Primary,,Positive in both cohorts,10
+Shared-set agreement,PheWeb and FinnGen,250,Primary,,Positive in either cohort,28
+Shared-set agreement,PheWeb and FinnGen,250,Primary,,Positive only in PheWeb,9
+Shared-set agreement,PheWeb and FinnGen,250,Primary,,Positive only in FinnGen,9
+Shared-set agreement,PheWeb and FinnGen,500,Primary,,Shared loci with valid fits in both cohorts,261
+Shared-set agreement,PheWeb and FinnGen,500,Primary,,Positive in both cohorts,9
+Shared-set agreement,PheWeb and FinnGen,500,Primary,,Positive in either cohort,28
+Shared-set agreement,PheWeb and FinnGen,500,Primary,,Positive only in PheWeb,10
+Shared-set agreement,PheWeb and FinnGen,500,Primary,,Positive only in FinnGen,9
+Locus evidence,FinnGen R13,250,Primary,L007,PP.H4,0.999999967652002
+Locus evidence,FinnGen R13,250,Primary,L007,PP.H3,3.23477847568033e-08
+Locus evidence,FinnGen R13,250,Primary,L007,Exact coronary lead P value,1.9081e-32
+Locus evidence,FinnGen R13,250,Primary,L007,Minimum regional coronary P value,1.9081e-32
+Locus evidence,FinnGen R13,250,Primary,L007,Coronary log odds ratio per LDL-C-raising allele,0.222869
+Locus evidence,FinnGen R13,250,Primary,L007,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L011,PP.H4,0.99339509901937
+Locus evidence,FinnGen R13,250,Primary,L011,PP.H3,0.00660490098065015
+Locus evidence,FinnGen R13,250,Primary,L011,Exact coronary lead P value,6.82339e-27
+Locus evidence,FinnGen R13,250,Primary,L011,Minimum regional coronary P value,6.39588e-27
+Locus evidence,FinnGen R13,250,Primary,L011,Coronary log odds ratio per LDL-C-raising allele,0.0896698
+Locus evidence,FinnGen R13,250,Primary,L011,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L026,PP.H4,0.86706712882232
+Locus evidence,FinnGen R13,250,Primary,L026,PP.H3,0.129444697110858
+Locus evidence,FinnGen R13,250,Primary,L026,Exact coronary lead P value,1.18626e-06
+Locus evidence,FinnGen R13,250,Primary,L026,Minimum regional coronary P value,1.66142e-07
+Locus evidence,FinnGen R13,250,Primary,L026,Coronary log odds ratio per LDL-C-raising allele,0.034617
+Locus evidence,FinnGen R13,250,Primary,L026,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L037,PP.H4,0.930485494228639
+Locus evidence,FinnGen R13,250,Primary,L037,PP.H3,0.0693513644907832
+Locus evidence,FinnGen R13,250,Primary,L037,Exact coronary lead P value,5.38096e-08
+Locus evidence,FinnGen R13,250,Primary,L037,Minimum regional coronary P value,8.65785e-09
+Locus evidence,FinnGen R13,250,Primary,L037,Coronary log odds ratio per LDL-C-raising allele,-0.0455175
+Locus evidence,FinnGen R13,250,Primary,L037,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,250,Primary,L076,PP.H4,0.00215324448346253
+Locus evidence,FinnGen R13,250,Primary,L076,PP.H3,0.973890642212033
+Locus evidence,FinnGen R13,250,Primary,L076,Exact coronary lead P value,0.00484373
+Locus evidence,FinnGen R13,250,Primary,L076,Minimum regional coronary P value,1.07783e-07
+Locus evidence,FinnGen R13,250,Primary,L076,Coronary log odds ratio per LDL-C-raising allele,0.0192467
+Locus evidence,FinnGen R13,250,Primary,L076,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L088,PP.H4,0.819758088145026
+Locus evidence,FinnGen R13,250,Primary,L088,PP.H3,0.18024159277972
+Locus evidence,FinnGen R13,250,Primary,L088,Exact coronary lead P value,5.67283e-11
+Locus evidence,FinnGen R13,250,Primary,L088,Minimum regional coronary P value,4.58881e-12
+Locus evidence,FinnGen R13,250,Primary,L088,Coronary log odds ratio per LDL-C-raising allele,-0.0565682
+Locus evidence,FinnGen R13,250,Primary,L088,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,250,Primary,L101,PP.H4,0.984714279213248
+Locus evidence,FinnGen R13,250,Primary,L101,PP.H3,0.0152857207867879
+Locus evidence,FinnGen R13,250,Primary,L101,Exact coronary lead P value,1.69161e-52
+Locus evidence,FinnGen R13,250,Primary,L101,Minimum regional coronary P value,3.21514e-53
+Locus evidence,FinnGen R13,250,Primary,L101,Coronary log odds ratio per LDL-C-raising allele,0.238686
+Locus evidence,FinnGen R13,250,Primary,L101,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L129,PP.H4,0.999032099805157
+Locus evidence,FinnGen R13,250,Primary,L129,PP.H3,0.000967899580602838
+Locus evidence,FinnGen R13,250,Primary,L129,Exact coronary lead P value,1.08693e-13
+Locus evidence,FinnGen R13,250,Primary,L129,Minimum regional coronary P value,1.08693e-13
+Locus evidence,FinnGen R13,250,Primary,L129,Coronary log odds ratio per LDL-C-raising allele,0.0514906
+Locus evidence,FinnGen R13,250,Primary,L129,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L134,PP.H4,0.926852207442188
+Locus evidence,FinnGen R13,250,Primary,L134,PP.H3,0.0731477925547492
+Locus evidence,FinnGen R13,250,Primary,L134,Exact coronary lead P value,3.03389e-146
+Locus evidence,FinnGen R13,250,Primary,L134,Minimum regional coronary P value,7.06318e-169
+Locus evidence,FinnGen R13,250,Primary,L134,Coronary log odds ratio per LDL-C-raising allele,-0.179232
+Locus evidence,FinnGen R13,250,Primary,L134,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,250,Primary,L159,PP.H4,0.747314380284721
+Locus evidence,FinnGen R13,250,Primary,L159,PP.H3,0.0912162074738308
+Locus evidence,FinnGen R13,250,Primary,L159,Exact coronary lead P value,0.000129491
+Locus evidence,FinnGen R13,250,Primary,L159,Minimum regional coronary P value,2.60747e-05
+Locus evidence,FinnGen R13,250,Primary,L159,Coronary log odds ratio per LDL-C-raising allele,0.0481681
+Locus evidence,FinnGen R13,250,Primary,L159,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L186,PP.H4,0.987645450663378
+Locus evidence,FinnGen R13,250,Primary,L186,PP.H3,0.0123545493344915
+Locus evidence,FinnGen R13,250,Primary,L186,Exact coronary lead P value,3.66016e-16
+Locus evidence,FinnGen R13,250,Primary,L186,Minimum regional coronary P value,1.6338e-17
+Locus evidence,FinnGen R13,250,Primary,L186,Coronary log odds ratio per LDL-C-raising allele,-0.0564343
+Locus evidence,FinnGen R13,250,Primary,L186,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,250,Primary,L237,PP.H4,0.475889603083648
+Locus evidence,FinnGen R13,250,Primary,L237,PP.H3,0.149943638716101
+Locus evidence,FinnGen R13,250,Primary,L237,Exact coronary lead P value,0.0168082
+Locus evidence,FinnGen R13,250,Primary,L237,Minimum regional coronary P value,1.72294e-05
+Locus evidence,FinnGen R13,250,Primary,L237,Coronary log odds ratio per LDL-C-raising allele,-0.0946548
+Locus evidence,FinnGen R13,250,Primary,L237,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,250,Primary,L244,PP.H4,0.954813301319364
+Locus evidence,FinnGen R13,250,Primary,L244,PP.H3,0.0451866986808324
+Locus evidence,FinnGen R13,250,Primary,L244,Exact coronary lead P value,5.02227e-31
+Locus evidence,FinnGen R13,250,Primary,L244,Minimum regional coronary P value,3.46497e-31
+Locus evidence,FinnGen R13,250,Primary,L244,Coronary log odds ratio per LDL-C-raising allele,0.133174
+Locus evidence,FinnGen R13,250,Primary,L244,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,250,Primary,L249,PP.H4,0.999778897913891
+Locus evidence,FinnGen R13,250,Primary,L249,PP.H3,0.000221102085709253
+Locus evidence,FinnGen R13,250,Primary,L249,Exact coronary lead P value,9.44278e-35
+Locus evidence,FinnGen R13,250,Primary,L249,Minimum regional coronary P value,9.44278e-35
+Locus evidence,FinnGen R13,250,Primary,L249,Coronary log odds ratio per LDL-C-raising allele,0.190905
+Locus evidence,FinnGen R13,250,Primary,L249,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L007,PP.H4,0.999999986116564
+Locus evidence,PheWeb 411.4,250,Primary,L007,PP.H3,6.371445180309e-09
+Locus evidence,PheWeb 411.4,250,Primary,L007,Exact coronary lead P value,3.5e-12
+Locus evidence,PheWeb 411.4,250,Primary,L007,Minimum regional coronary P value,3.5e-12
+Locus evidence,PheWeb 411.4,250,Primary,L007,Coronary log odds ratio per LDL-C-raising allele,0.3
+Locus evidence,PheWeb 411.4,250,Primary,L007,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L011,PP.H4,0.98231827111821
+Locus evidence,PheWeb 411.4,250,Primary,L011,PP.H3,0.0176817288816188
+Locus evidence,PheWeb 411.4,250,Primary,L011,Exact coronary lead P value,1.1e-26
+Locus evidence,PheWeb 411.4,250,Primary,L011,Minimum regional coronary P value,1.1e-26
+Locus evidence,PheWeb 411.4,250,Primary,L011,Coronary log odds ratio per LDL-C-raising allele,0.14
+Locus evidence,PheWeb 411.4,250,Primary,L011,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L026,PP.H4,0.890485357194162
+Locus evidence,PheWeb 411.4,250,Primary,L026,PP.H3,0.103934610215483
+Locus evidence,PheWeb 411.4,250,Primary,L026,Exact coronary lead P value,2.7e-06
+Locus evidence,PheWeb 411.4,250,Primary,L026,Minimum regional coronary P value,5.2e-07
+Locus evidence,PheWeb 411.4,250,Primary,L026,Coronary log odds ratio per LDL-C-raising allele,0.056
+Locus evidence,PheWeb 411.4,250,Primary,L026,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L037,PP.H4,0.989457131651829
+Locus evidence,PheWeb 411.4,250,Primary,L037,PP.H3,0.0102174039567322
+Locus evidence,PheWeb 411.4,250,Primary,L037,Exact coronary lead P value,2.4e-07
+Locus evidence,PheWeb 411.4,250,Primary,L037,Minimum regional coronary P value,2.4e-07
+Locus evidence,PheWeb 411.4,250,Primary,L037,Coronary log odds ratio per LDL-C-raising allele,-0.064
+Locus evidence,PheWeb 411.4,250,Primary,L037,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,250,Primary,L076,PP.H4,0.083324292040211
+Locus evidence,PheWeb 411.4,250,Primary,L076,PP.H3,0.337673318954191
+Locus evidence,PheWeb 411.4,250,Primary,L076,Exact coronary lead P value,0.005
+Locus evidence,PheWeb 411.4,250,Primary,L076,Minimum regional coronary P value,5.1e-05
+Locus evidence,PheWeb 411.4,250,Primary,L076,Coronary log odds ratio per LDL-C-raising allele,0.031
+Locus evidence,PheWeb 411.4,250,Primary,L076,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L088,PP.H4,0.853106724131254
+Locus evidence,PheWeb 411.4,250,Primary,L088,PP.H3,0.146337020261283
+Locus evidence,PheWeb 411.4,250,Primary,L088,Exact coronary lead P value,2.7e-07
+Locus evidence,PheWeb 411.4,250,Primary,L088,Minimum regional coronary P value,4.3e-08
+Locus evidence,PheWeb 411.4,250,Primary,L088,Coronary log odds ratio per LDL-C-raising allele,-0.088
+Locus evidence,PheWeb 411.4,250,Primary,L088,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,250,Primary,L101,PP.H4,0.998002015887385
+Locus evidence,PheWeb 411.4,250,Primary,L101,PP.H3,0.00199798411258965
+Locus evidence,PheWeb 411.4,250,Primary,L101,Exact coronary lead P value,9.8e-74
+Locus evidence,PheWeb 411.4,250,Primary,L101,Minimum regional coronary P value,7.5e-74
+Locus evidence,PheWeb 411.4,250,Primary,L101,Coronary log odds ratio per LDL-C-raising allele,0.38
+Locus evidence,PheWeb 411.4,250,Primary,L101,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L129,PP.H4,0.999174186251456
+Locus evidence,PheWeb 411.4,250,Primary,L129,PP.H3,0.000825620645996319
+Locus evidence,PheWeb 411.4,250,Primary,L129,Exact coronary lead P value,1.8e-10
+Locus evidence,PheWeb 411.4,250,Primary,L129,Minimum regional coronary P value,1.8e-10
+Locus evidence,PheWeb 411.4,250,Primary,L129,Coronary log odds ratio per LDL-C-raising allele,0.072
+Locus evidence,PheWeb 411.4,250,Primary,L129,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L134,PP.H4,0.935530576450332
+Locus evidence,PheWeb 411.4,250,Primary,L134,PP.H3,0.0644694235469372
+Locus evidence,PheWeb 411.4,250,Primary,L134,Exact coronary lead P value,3.1e-84
+Locus evidence,PheWeb 411.4,250,Primary,L134,Minimum regional coronary P value,3.4e-96
+Locus evidence,PheWeb 411.4,250,Primary,L134,Coronary log odds ratio per LDL-C-raising allele,-0.22
+Locus evidence,PheWeb 411.4,250,Primary,L134,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,250,Primary,L159,PP.H4,0.804142808122071
+Locus evidence,PheWeb 411.4,250,Primary,L159,PP.H3,0.118406103972837
+Locus evidence,PheWeb 411.4,250,Primary,L159,Exact coronary lead P value,7e-05
+Locus evidence,PheWeb 411.4,250,Primary,L159,Minimum regional coronary P value,3.2e-05
+Locus evidence,PheWeb 411.4,250,Primary,L159,Coronary log odds ratio per LDL-C-raising allele,0.086
+Locus evidence,PheWeb 411.4,250,Primary,L159,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L186,PP.H4,0.987266879178493
+Locus evidence,PheWeb 411.4,250,Primary,L186,PP.H3,0.0127331199565741
+Locus evidence,PheWeb 411.4,250,Primary,L186,Exact coronary lead P value,2.1e-13
+Locus evidence,PheWeb 411.4,250,Primary,L186,Minimum regional coronary P value,1.3e-13
+Locus evidence,PheWeb 411.4,250,Primary,L186,Coronary log odds ratio per LDL-C-raising allele,-0.08
+Locus evidence,PheWeb 411.4,250,Primary,L186,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,250,Primary,L237,PP.H4,0.894465824912058
+Locus evidence,PheWeb 411.4,250,Primary,L237,PP.H3,0.0582865404380755
+Locus evidence,PheWeb 411.4,250,Primary,L237,Exact coronary lead P value,8.3e-05
+Locus evidence,PheWeb 411.4,250,Primary,L237,Minimum regional coronary P value,8.8e-06
+Locus evidence,PheWeb 411.4,250,Primary,L237,Coronary log odds ratio per LDL-C-raising allele,-0.19
+Locus evidence,PheWeb 411.4,250,Primary,L237,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,250,Primary,L244,PP.H4,0.912408699657723
+Locus evidence,PheWeb 411.4,250,Primary,L244,PP.H3,0.0875913003417772
+Locus evidence,PheWeb 411.4,250,Primary,L244,Exact coronary lead P value,1.5e-16
+Locus evidence,PheWeb 411.4,250,Primary,L244,Minimum regional coronary P value,1.3e-16
+Locus evidence,PheWeb 411.4,250,Primary,L244,Coronary log odds ratio per LDL-C-raising allele,0.14
+Locus evidence,PheWeb 411.4,250,Primary,L244,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,250,Primary,L249,PP.H4,0.807879836955474
+Locus evidence,PheWeb 411.4,250,Primary,L249,PP.H3,0.192120163044084
+Locus evidence,PheWeb 411.4,250,Primary,L249,Exact coronary lead P value,1.1e-20
+Locus evidence,PheWeb 411.4,250,Primary,L249,Minimum regional coronary P value,2e-22
+Locus evidence,PheWeb 411.4,250,Primary,L249,Coronary log odds ratio per LDL-C-raising allele,0.19
+Locus evidence,PheWeb 411.4,250,Primary,L249,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L007,PP.H4,0.999999967642453
+Locus evidence,FinnGen R13,500,Primary,L007,PP.H3,3.23573682569142e-08
+Locus evidence,FinnGen R13,500,Primary,L007,Exact coronary lead P value,1.9081e-32
+Locus evidence,FinnGen R13,500,Primary,L007,Minimum regional coronary P value,1.9081e-32
+Locus evidence,FinnGen R13,500,Primary,L007,Coronary log odds ratio per LDL-C-raising allele,0.222869
+Locus evidence,FinnGen R13,500,Primary,L007,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L011,PP.H4,0.99339509901937
+Locus evidence,FinnGen R13,500,Primary,L011,PP.H3,0.00660490098065015
+Locus evidence,FinnGen R13,500,Primary,L011,Exact coronary lead P value,6.82339e-27
+Locus evidence,FinnGen R13,500,Primary,L011,Minimum regional coronary P value,6.39588e-27
+Locus evidence,FinnGen R13,500,Primary,L011,Coronary log odds ratio per LDL-C-raising allele,0.0896698
+Locus evidence,FinnGen R13,500,Primary,L011,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L026,PP.H4,0.808671561383994
+Locus evidence,FinnGen R13,500,Primary,L026,PP.H3,0.18807458166378
+Locus evidence,FinnGen R13,500,Primary,L026,Exact coronary lead P value,1.18626e-06
+Locus evidence,FinnGen R13,500,Primary,L026,Minimum regional coronary P value,7.06399e-08
+Locus evidence,FinnGen R13,500,Primary,L026,Coronary log odds ratio per LDL-C-raising allele,0.034617
+Locus evidence,FinnGen R13,500,Primary,L026,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L037,PP.H4,0.930459710631922
+Locus evidence,FinnGen R13,500,Primary,L037,PP.H3,0.069377152608116
+Locus evidence,FinnGen R13,500,Primary,L037,Exact coronary lead P value,5.38096e-08
+Locus evidence,FinnGen R13,500,Primary,L037,Minimum regional coronary P value,8.65785e-09
+Locus evidence,FinnGen R13,500,Primary,L037,Coronary log odds ratio per LDL-C-raising allele,-0.0455175
+Locus evidence,FinnGen R13,500,Primary,L037,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,500,Primary,L076,PP.H4,0.00186488276285979
+Locus evidence,FinnGen R13,500,Primary,L076,PP.H3,0.977387197941451
+Locus evidence,FinnGen R13,500,Primary,L076,Exact coronary lead P value,0.00484373
+Locus evidence,FinnGen R13,500,Primary,L076,Minimum regional coronary P value,1.07783e-07
+Locus evidence,FinnGen R13,500,Primary,L076,Coronary log odds ratio per LDL-C-raising allele,0.0192467
+Locus evidence,FinnGen R13,500,Primary,L076,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L088,PP.H4,0.754690765944195
+Locus evidence,FinnGen R13,500,Primary,L088,PP.H3,0.24530894030676
+Locus evidence,FinnGen R13,500,Primary,L088,Exact coronary lead P value,5.67283e-11
+Locus evidence,FinnGen R13,500,Primary,L088,Minimum regional coronary P value,4.58881e-12
+Locus evidence,FinnGen R13,500,Primary,L088,Coronary log odds ratio per LDL-C-raising allele,-0.0565682
+Locus evidence,FinnGen R13,500,Primary,L088,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,500,Primary,L101,PP.H4,0.984714279213248
+Locus evidence,FinnGen R13,500,Primary,L101,PP.H3,0.0152857207867879
+Locus evidence,FinnGen R13,500,Primary,L101,Exact coronary lead P value,1.69161e-52
+Locus evidence,FinnGen R13,500,Primary,L101,Minimum regional coronary P value,3.21514e-53
+Locus evidence,FinnGen R13,500,Primary,L101,Coronary log odds ratio per LDL-C-raising allele,0.238686
+Locus evidence,FinnGen R13,500,Primary,L101,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L129,PP.H4,0.999032099722587
+Locus evidence,FinnGen R13,500,Primary,L129,PP.H3,0.000967899663134995
+Locus evidence,FinnGen R13,500,Primary,L129,Exact coronary lead P value,1.08693e-13
+Locus evidence,FinnGen R13,500,Primary,L129,Minimum regional coronary P value,1.08693e-13
+Locus evidence,FinnGen R13,500,Primary,L129,Coronary log odds ratio per LDL-C-raising allele,0.0514906
+Locus evidence,FinnGen R13,500,Primary,L129,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L134,PP.H4,0.926852207441714
+Locus evidence,FinnGen R13,500,Primary,L134,PP.H3,0.0731477925552107
+Locus evidence,FinnGen R13,500,Primary,L134,Exact coronary lead P value,3.03389e-146
+Locus evidence,FinnGen R13,500,Primary,L134,Minimum regional coronary P value,7.06318e-169
+Locus evidence,FinnGen R13,500,Primary,L134,Coronary log odds ratio per LDL-C-raising allele,-0.179232
+Locus evidence,FinnGen R13,500,Primary,L134,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,500,Primary,L159,PP.H4,0.720673014902704
+Locus evidence,FinnGen R13,500,Primary,L159,PP.H3,0.123613872644839
+Locus evidence,FinnGen R13,500,Primary,L159,Exact coronary lead P value,0.000129491
+Locus evidence,FinnGen R13,500,Primary,L159,Minimum regional coronary P value,2.60747e-05
+Locus evidence,FinnGen R13,500,Primary,L159,Coronary log odds ratio per LDL-C-raising allele,0.0481681
+Locus evidence,FinnGen R13,500,Primary,L159,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L186,PP.H4,0.98725955451798
+Locus evidence,FinnGen R13,500,Primary,L186,PP.H3,0.0127404454798878
+Locus evidence,FinnGen R13,500,Primary,L186,Exact coronary lead P value,3.66016e-16
+Locus evidence,FinnGen R13,500,Primary,L186,Minimum regional coronary P value,1.6338e-17
+Locus evidence,FinnGen R13,500,Primary,L186,Coronary log odds ratio per LDL-C-raising allele,-0.0564343
+Locus evidence,FinnGen R13,500,Primary,L186,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,500,Primary,L237,PP.H4,0.357516490428983
+Locus evidence,FinnGen R13,500,Primary,L237,PP.H3,0.361387135019796
+Locus evidence,FinnGen R13,500,Primary,L237,Exact coronary lead P value,0.0168082
+Locus evidence,FinnGen R13,500,Primary,L237,Minimum regional coronary P value,1.72294e-05
+Locus evidence,FinnGen R13,500,Primary,L237,Coronary log odds ratio per LDL-C-raising allele,-0.0946548
+Locus evidence,FinnGen R13,500,Primary,L237,Opposite coronary lead direction,1
+Locus evidence,FinnGen R13,500,Primary,L244,PP.H4,0.954813301319364
+Locus evidence,FinnGen R13,500,Primary,L244,PP.H3,0.0451866986808324
+Locus evidence,FinnGen R13,500,Primary,L244,Exact coronary lead P value,5.02227e-31
+Locus evidence,FinnGen R13,500,Primary,L244,Minimum regional coronary P value,3.46497e-31
+Locus evidence,FinnGen R13,500,Primary,L244,Coronary log odds ratio per LDL-C-raising allele,0.133174
+Locus evidence,FinnGen R13,500,Primary,L244,Opposite coronary lead direction,0
+Locus evidence,FinnGen R13,500,Primary,L249,PP.H4,0.999778897913891
+Locus evidence,FinnGen R13,500,Primary,L249,PP.H3,0.000221102085709253
+Locus evidence,FinnGen R13,500,Primary,L249,Exact coronary lead P value,9.44278e-35
+Locus evidence,FinnGen R13,500,Primary,L249,Minimum regional coronary P value,9.44278e-35
+Locus evidence,FinnGen R13,500,Primary,L249,Coronary log odds ratio per LDL-C-raising allele,0.190905
+Locus evidence,FinnGen R13,500,Primary,L249,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L007,PP.H4,0.999999983675025
+Locus evidence,PheWeb 411.4,500,Primary,L007,PP.H3,9.11097674597405e-09
+Locus evidence,PheWeb 411.4,500,Primary,L007,Exact coronary lead P value,3.5e-12
+Locus evidence,PheWeb 411.4,500,Primary,L007,Minimum regional coronary P value,3.5e-12
+Locus evidence,PheWeb 411.4,500,Primary,L007,Coronary log odds ratio per LDL-C-raising allele,0.3
+Locus evidence,PheWeb 411.4,500,Primary,L007,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L011,PP.H4,0.98231827111821
+Locus evidence,PheWeb 411.4,500,Primary,L011,PP.H3,0.0176817288816188
+Locus evidence,PheWeb 411.4,500,Primary,L011,Exact coronary lead P value,1.1e-26
+Locus evidence,PheWeb 411.4,500,Primary,L011,Minimum regional coronary P value,1.1e-26
+Locus evidence,PheWeb 411.4,500,Primary,L011,Coronary log odds ratio per LDL-C-raising allele,0.14
+Locus evidence,PheWeb 411.4,500,Primary,L011,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L026,PP.H4,0.885937569065469
+Locus evidence,PheWeb 411.4,500,Primary,L026,PP.H3,0.108508555411488
+Locus evidence,PheWeb 411.4,500,Primary,L026,Exact coronary lead P value,2.7e-06
+Locus evidence,PheWeb 411.4,500,Primary,L026,Minimum regional coronary P value,5.2e-07
+Locus evidence,PheWeb 411.4,500,Primary,L026,Coronary log odds ratio per LDL-C-raising allele,0.056
+Locus evidence,PheWeb 411.4,500,Primary,L026,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L037,PP.H4,0.989338470356727
+Locus evidence,PheWeb 411.4,500,Primary,L037,PP.H3,0.0103361042833647
+Locus evidence,PheWeb 411.4,500,Primary,L037,Exact coronary lead P value,2.4e-07
+Locus evidence,PheWeb 411.4,500,Primary,L037,Minimum regional coronary P value,2.4e-07
+Locus evidence,PheWeb 411.4,500,Primary,L037,Coronary log odds ratio per LDL-C-raising allele,-0.064
+Locus evidence,PheWeb 411.4,500,Primary,L037,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,500,Primary,L076,PP.H4,0.0664691540300516
+Locus evidence,PheWeb 411.4,500,Primary,L076,PP.H3,0.471651146349937
+Locus evidence,PheWeb 411.4,500,Primary,L076,Exact coronary lead P value,0.005
+Locus evidence,PheWeb 411.4,500,Primary,L076,Minimum regional coronary P value,5.1e-05
+Locus evidence,PheWeb 411.4,500,Primary,L076,Coronary log odds ratio per LDL-C-raising allele,0.031
+Locus evidence,PheWeb 411.4,500,Primary,L076,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L088,PP.H4,0.85254578980693
+Locus evidence,PheWeb 411.4,500,Primary,L088,PP.H3,0.146898320316656
+Locus evidence,PheWeb 411.4,500,Primary,L088,Exact coronary lead P value,2.7e-07
+Locus evidence,PheWeb 411.4,500,Primary,L088,Minimum regional coronary P value,4.3e-08
+Locus evidence,PheWeb 411.4,500,Primary,L088,Coronary log odds ratio per LDL-C-raising allele,-0.088
+Locus evidence,PheWeb 411.4,500,Primary,L088,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,500,Primary,L101,PP.H4,0.998002015887385
+Locus evidence,PheWeb 411.4,500,Primary,L101,PP.H3,0.00199798411258965
+Locus evidence,PheWeb 411.4,500,Primary,L101,Exact coronary lead P value,9.8e-74
+Locus evidence,PheWeb 411.4,500,Primary,L101,Minimum regional coronary P value,7.5e-74
+Locus evidence,PheWeb 411.4,500,Primary,L101,Coronary log odds ratio per LDL-C-raising allele,0.38
+Locus evidence,PheWeb 411.4,500,Primary,L101,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L129,PP.H4,0.999174123351632
+Locus evidence,PheWeb 411.4,500,Primary,L129,PP.H3,0.000825683545814626
+Locus evidence,PheWeb 411.4,500,Primary,L129,Exact coronary lead P value,1.8e-10
+Locus evidence,PheWeb 411.4,500,Primary,L129,Minimum regional coronary P value,1.8e-10
+Locus evidence,PheWeb 411.4,500,Primary,L129,Coronary log odds ratio per LDL-C-raising allele,0.072
+Locus evidence,PheWeb 411.4,500,Primary,L129,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L134,PP.H4,0.943186618042266
+Locus evidence,PheWeb 411.4,500,Primary,L134,PP.H3,0.0568133819551675
+Locus evidence,PheWeb 411.4,500,Primary,L134,Exact coronary lead P value,3.1e-84
+Locus evidence,PheWeb 411.4,500,Primary,L134,Minimum regional coronary P value,3.4e-96
+Locus evidence,PheWeb 411.4,500,Primary,L134,Coronary log odds ratio per LDL-C-raising allele,-0.22
+Locus evidence,PheWeb 411.4,500,Primary,L134,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,500,Primary,L159,PP.H4,0.837523005440884
+Locus evidence,PheWeb 411.4,500,Primary,L159,PP.H3,0.0984105148082964
+Locus evidence,PheWeb 411.4,500,Primary,L159,Exact coronary lead P value,7e-05
+Locus evidence,PheWeb 411.4,500,Primary,L159,Minimum regional coronary P value,3.2e-05
+Locus evidence,PheWeb 411.4,500,Primary,L159,Coronary log odds ratio per LDL-C-raising allele,0.086
+Locus evidence,PheWeb 411.4,500,Primary,L159,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L186,PP.H4,0.987001192690908
+Locus evidence,PheWeb 411.4,500,Primary,L186,PP.H3,0.0129988064444017
+Locus evidence,PheWeb 411.4,500,Primary,L186,Exact coronary lead P value,2.1e-13
+Locus evidence,PheWeb 411.4,500,Primary,L186,Minimum regional coronary P value,1.3e-13
+Locus evidence,PheWeb 411.4,500,Primary,L186,Coronary log odds ratio per LDL-C-raising allele,-0.08
+Locus evidence,PheWeb 411.4,500,Primary,L186,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,500,Primary,L237,PP.H4,0.87662149219713
+Locus evidence,PheWeb 411.4,500,Primary,L237,PP.H3,0.0770734303120328
+Locus evidence,PheWeb 411.4,500,Primary,L237,Exact coronary lead P value,8.3e-05
+Locus evidence,PheWeb 411.4,500,Primary,L237,Minimum regional coronary P value,8.8e-06
+Locus evidence,PheWeb 411.4,500,Primary,L237,Coronary log odds ratio per LDL-C-raising allele,-0.19
+Locus evidence,PheWeb 411.4,500,Primary,L237,Opposite coronary lead direction,1
+Locus evidence,PheWeb 411.4,500,Primary,L244,PP.H4,0.912408699653574
+Locus evidence,PheWeb 411.4,500,Primary,L244,PP.H3,0.0875913003459994
+Locus evidence,PheWeb 411.4,500,Primary,L244,Exact coronary lead P value,1.5e-16
+Locus evidence,PheWeb 411.4,500,Primary,L244,Minimum regional coronary P value,1.3e-16
+Locus evidence,PheWeb 411.4,500,Primary,L244,Coronary log odds ratio per LDL-C-raising allele,0.14
+Locus evidence,PheWeb 411.4,500,Primary,L244,Opposite coronary lead direction,0
+Locus evidence,PheWeb 411.4,500,Primary,L249,PP.H4,0.808034960411714
+Locus evidence,PheWeb 411.4,500,Primary,L249,PP.H3,0.191965039588328
+Locus evidence,PheWeb 411.4,500,Primary,L249,Exact coronary lead P value,1.1e-20
+Locus evidence,PheWeb 411.4,500,Primary,L249,Minimum regional coronary P value,2e-22
+Locus evidence,PheWeb 411.4,500,Primary,L249,Coronary log odds ratio per LDL-C-raising allele,0.19
+Locus evidence,PheWeb 411.4,500,Primary,L249,Opposite coronary lead direction,0

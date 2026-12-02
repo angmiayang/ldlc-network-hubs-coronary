@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the accompanying article."
+title: "Reproducibility package: network hubs at LDL cholesterol loci and coronary atherosclerosis"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/angmiayang/ldlc-network-hubs-coronary"
+authors:
+  - family-names: Ang
+    given-names: Mia Yang
+    affiliation: "Sunway University, Malaysia"
+keywords:
+  - LDL cholesterol
+  - GWAS
+  - network hubs
+  - coronary atherosclerosis
+  - colocalisation

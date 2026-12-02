@@ -1,0 +1,285 @@
+Regional coronary evidence for the LDL-C hub lists
+Scope,One row per LDL-C locus. Regional evidence is evaluated within ±500 kb in each cohort.
+Data source,"GLGC 2021 European LDL-C excluding UK Biobank, download verified 2026-11-25 UTC."
+Data source,"UKB-TOPMed PheWeb coronary atherosclerosis (phecode 411.4), download verified 2026-11-26 UTC."
+Data source,"FinnGen R13 coronary atherosclerosis (I9_CORATHER), download verified 2026-11-26 UTC."
+Data source,"MAGMA 1000 Genomes Phase 3 European reference and GTEx v8 MASHR models, accessed 2026-11-27 UTC."
+Data source,"Human STRING v12.0 association scores and preferred protein names, download verified 2026-11-26 UTC."
+Abbreviations,LDL-C = low-density lipoprotein cholesterol.
+Case and control counts,"PheWeb includes 20,454 cases and 374,655 controls. FinnGen includes 67,091 cases and 396,043 controls."
+
+Locus ID,GRCh38 chromosome,LDL-C lead GRCh38 key,Reserved control gene,Mapped for nomination,Represented by DISCOVERY,PheWeb regional assessment,FinnGen regional assessment,PheWeb minimum regional P value,FinnGen minimum regional P value,Assessable in both cohorts,Represented by HUBS,Represented by EXPANDED_HUBS,HUBS gene symbols,EXPANDED_HUBS gene symbols
+L001,1,1:2394570:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.1e-05,7.18141e-06,Yes,No,No,,
+L002,1,1:15844408:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2e-06,5.59964e-05,Yes,Yes,No,EPHA2,
+L003,1,1:18481971:T:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.3e-06,0.000527716,Yes,No,No,,
+L004,1,1:23444023:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00012,0.000873675,Yes,No,Yes,,"KDM1A,RPL11"
+L005,1,1:25442446:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7e-05,3.63396e-06,Yes,No,No,,
+L006,1,1:45345193:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.9e-05,2.20973e-05,Yes,No,No,,
+L007,1,1:55039974:G:T,PCSK9,Yes,Yes,"Reserved control, regional positive","Reserved control, regional positive",3.5e-12,1.9081e-32,No,Yes,No,PCSK9,
+L008,1,1:61219962:AAAAT:A,,Yes,No,Exact lead unavailable,Below regional evidence threshold,2.4e-05,4.14448e-06,No,No,No,,
+L009,1,1:62445670:T:C,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,0.00013,2.99282e-07,Yes,No,No,,
+L010,1,1:92543881:C:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.4e-06,0.000100448,Yes,No,Yes,,RPL5
+L011,1,1:109274968:G:T,,Yes,Yes,Regional positive,Regional positive,1.1e-26,6.39588e-27,Yes,Yes,No,"PSMA5,PSRC1,SORT1",
+L012,1,1:111193767:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.7e-05,0.000218258,Yes,No,No,,
+L013,1,1:150986360:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.1e-07,1.85136e-05,Yes,No,No,,
+L014,1,1:155133578:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00016,7.41908e-05,Yes,No,Yes,,MUC1
+L015,1,1:177969302:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.1e-05,0.000380435,Yes,No,No,,
+L016,1,1:182196349:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00011,0.00245635,Yes,No,No,,
+L017,1,1:220796686:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.7e-07,0.000791754,Yes,No,No,,
+L018,1,1:224197009:A:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.9e-05,4.80994e-07,Yes,No,No,,
+L019,1,1:234717013:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.7e-05,2.06747e-05,Yes,No,No,,
+L020,2,2:3594771:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.4e-05,2.55823e-06,Yes,No,No,,
+L021,2,2:17773988:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.8e-05,1.79127e-05,Yes,No,No,,
+L022,2,2:21068657:G:A,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,6.7e-06,8.51354e-07,Yes,Yes,Yes,APOB,APOB
+L023,2,2:27508073:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.7e-06,8.96169e-06,Yes,No,No,,
+L024,2,2:43845437:G:T,,Yes,Yes,Regional positive,Regional positive,3.2e-10,1.26445e-11,Yes,No,No,,
+L025,2,2:45938730:C:CAAAT,,Yes,No,Exact lead unavailable,Below regional evidence threshold,3.9e-05,6.14483e-07,No,No,No,,
+L026,2,2:62712262:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.2e-07,7.06399e-08,Yes,No,No,,
+L027,2,2:70318756:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.6e-05,6.44659e-05,Yes,No,No,,
+L028,2,2:88129664:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.3e-05,9.12137e-05,Yes,Yes,No,FABP1,
+L029,2,2:101015426:C:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5e-05,2.784e-06,Yes,No,No,,
+L030,2,2:108448548:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.9e-06,6.39985e-05,Yes,No,No,,
+L031,2,2:118087545:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.9e-05,0.000287601,Yes,No,No,,
+L032,2,2:120548864:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.4e-05,7.66761e-06,Yes,No,No,,
+L033,2,2:135197227:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.3e-05,4.08056e-05,Yes,No,No,,
+L034,2,2:157585493:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.7e-05,4.54433e-05,Yes,No,No,,
+L035,2,2:168971286:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2e-05,6.92835e-05,Yes,No,No,,
+L036,2,2:203184117:G:A,,Yes,No,Regional positive,Regional positive,3.9e-14,2.4837e-21,Yes,No,No,,
+L037,2,2:215435759:T:A,,Yes,No,Below regional evidence threshold,Regional positive,2.4e-07,8.65785e-09,Yes,Yes,Yes,FN1,FN1
+L038,2,2:233759924:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00023,0.000288988,Yes,No,No,,
+L039,3,3:12424991:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.5e-06,1.99779e-07,Yes,Yes,Yes,RAF1,PPARG
+L040,3,3:24478792:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.4e-05,0.000123137,Yes,No,No,,
+L041,3,3:32473155:T:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.6e-06,1.32535e-05,Yes,No,No,,
+L042,3,3:52527763:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.1e-05,2.44839e-05,Yes,No,No,,
+L043,3,3:58434886:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.6e-05,0.000113708,Yes,No,No,,
+L044,3,3:69761143:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.3e-05,0.000190599,Yes,No,No,,
+L045,3,3:100735015:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00019,2.02568e-06,Yes,No,No,,
+L046,3,3:119817582:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.6e-05,7.46947e-05,Yes,Yes,Yes,GSK3B,GSK3B
+L047,3,3:122566371:CT:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.9e-05,6.02338e-07,Yes,No,No,,
+L048,3,3:125240990:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.3e-06,6.39735e-06,Yes,No,No,,
+L049,3,3:127573490:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.9e-05,0.000332989,Yes,No,Yes,,SEC61A1
+L050,3,3:129562595:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9e-05,4.96124e-06,Yes,No,No,,
+L051,3,3:132469319:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.2e-06,0.00044727,Yes,No,No,,
+L052,3,3:136269570:G:A,,Yes,No,Regional positive,Regional positive,1.2e-09,4.7698e-09,Yes,No,No,,
+L053,3,3:142941864:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.6e-05,0.000171206,Yes,No,No,,
+L054,3,3:155843189:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.3e-05,7.33179e-05,Yes,No,No,,
+L055,3,3:160550070:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.3e-05,0.000248113,Yes,No,No,,
+L056,3,3:171816735:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.2e-07,7.95866e-06,Yes,No,No,,
+L057,3,3:187013539:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.9e-05,4.25687e-05,Yes,No,No,,
+L058,3,3:196215209:TG:T,,Yes,No,Exact lead unavailable,Exact lead unavailable,2.9e-05,2.0868e-05,No,No,No,,
+L059,4,4:3442204:A:G,,Yes,No,Below regional evidence threshold,Regional positive,1.1e-05,1.04174e-08,Yes,No,Yes,,HTT
+L060,4,4:7218206:T:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.7e-06,3.13762e-05,Yes,No,No,,
+L061,4,4:15045267:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.2e-05,0.000137249,Yes,No,No,,
+L062,4,4:53563723:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.9e-05,0.000727461,Yes,No,No,,
+L063,4,4:73167847:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00018,9.03941e-05,Yes,No,No,,
+L064,4,4:87131067:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.6e-05,3.66986e-05,Yes,No,No,,
+L065,4,4:99566213:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.4e-05,0.000165852,Yes,No,No,,
+L066,4,4:102267552:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8.2e-05,0.000195961,Yes,No,Yes,,NFKB1
+L067,4,4:105143526:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.7e-05,0.000266569,Yes,No,No,,
+L068,4,4:119202262:C:G,,Yes,No,Below regional evidence threshold,Regional positive,1.1e-05,1.23908e-11,Yes,No,No,,
+L069,4,4:150284905:G:T,,Yes,No,Below regional evidence threshold,Regional positive,3e-06,2.34488e-09,Yes,No,No,,
+L070,4,4:153269813:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.8e-07,6.64661e-05,Yes,No,Yes,,TLR2
+L071,4,4:154568456:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.6e-05,9.0918e-07,Yes,Yes,No,FGB,
+L072,4,4:184331866:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.8e-06,5.12448e-05,Yes,No,No,,
+L073,5,5:52785075:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.1e-06,3.66201e-06,Yes,No,No,,
+L074,5,5:56564125:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.6e-05,1.30737e-05,Yes,No,No,,
+L075,5,5:72718573:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.6e-05,0.000167517,Yes,No,No,,
+L076,5,5:75360714:T:C,HMGCR,Yes,Yes,"Reserved control, below regional evidence threshold","Reserved control, below regional evidence threshold",5.1e-05,1.07783e-07,No,Yes,Yes,HMGCR,HMGCR
+L077,5,5:96950582:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.9e-05,0.000712131,Yes,No,No,,
+L078,5,5:123492866:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00015,1.49651e-06,Yes,No,No,,
+L079,5,5:132461230:G:A,,Yes,No,Below regional evidence threshold,Regional positive,8.1e-05,1.65017e-08,Yes,Yes,Yes,IRF1,IRF1
+L080,5,5:136124665:AAT:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.2e-05,1.93157e-05,Yes,No,No,,
+L081,5,5:142537302:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.3e-07,8.95798e-06,Yes,No,No,,
+L082,5,5:156968992:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00012,0.000987188,Yes,No,No,,
+L083,5,5:177101105:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.1e-05,2.12427e-05,Yes,Yes,No,FGFR4,
+L084,6,6:11850521:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.9e-05,1.13564e-06,Yes,No,No,,
+L085,6,6:16126703:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9e-06,9.95566e-05,Yes,No,No,,
+L086,6,6:22343363:G:A,,Yes,No,Below regional evidence threshold,Regional positive,2.7e-07,1.19426e-11,Yes,No,No,,
+L087,6,6:32659923:A:G,,Yes,Yes,Below regional evidence threshold,Regional positive,1e-06,3.2923e-16,Yes,Yes,No,"HLA-DRA,HLA-DRB1,NOTCH4",
+L088,6,6:34635914:G:A,,Yes,No,Regional positive,Regional positive,4.3e-08,4.58881e-12,Yes,No,No,,
+L089,6,6:37070042:TA:T,,Yes,No,Exact lead unavailable,Exact lead unavailable,1.5e-06,1.48936e-19,No,No,No,,
+L090,6,6:41200599:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.4e-05,4.57067e-05,Yes,No,No,,
+L091,6,6:42972935:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.5e-06,7.38856e-06,Yes,No,No,,
+L092,6,6:52570445:C:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.4e-05,6.98586e-05,Yes,No,No,,
+L093,6,6:100154877:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.4e-05,0.000215214,Yes,No,No,,
+L094,6,6:105908171:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.2e-05,6.18187e-05,Yes,No,No,,
+L095,6,6:116004396:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.9e-06,6.95985e-06,Yes,No,No,,
+L096,6,6:126767173:T:C,,Yes,No,Below regional evidence threshold,Exact lead unavailable,8.1e-05,7.20659e-06,No,No,No,,
+L097,6,6:130049910:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.7e-05,0.000218887,Yes,No,No,,
+L098,6,6:135107399:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00015,9.86666e-05,Yes,No,No,,
+L099,6,6:139009994:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.1e-05,8.36123e-05,Yes,No,No,,
+L100,6,6:151577371:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.7e-05,5.04871e-08,Yes,Yes,Yes,ESR1,ESR1
+L101,6,6:160589086:A:G,,Yes,Yes,Regional positive,Regional positive,7.5e-74,3.21514e-53,Yes,Yes,No,PLG,
+L102,7,7:1010313:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.5e-05,2.45335e-07,Yes,No,No,,
+L103,7,7:2256917:A:G,,Yes,No,Below regional evidence threshold,Exact lead unavailable,1.2e-05,5.29737e-05,No,No,No,,
+L104,7,7:21566355:A:G,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,3.7e-05,2.82468e-05,Yes,No,No,,
+L105,7,7:25952206:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3e-05,1.71799e-05,Yes,No,No,,
+L106,7,7:36132343:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.7e-05,1.546e-06,Yes,No,No,,
+L107,7,7:41708910:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.9e-05,5.0313e-05,Yes,No,No,,
+L108,7,7:44544952:G:C,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,2.3e-06,7.1305e-08,Yes,No,No,,
+L109,7,7:73427493:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.9e-06,2.29885e-05,Yes,No,Yes,,MLXIPL
+L110,7,7:75641493:C:T,,Yes,No,Exact lead unavailable,Exact lead unavailable,0.0001,4.52981e-05,No,No,No,,
+L111,7,7:87453841:C:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00015,3.2308e-05,Yes,No,No,,
+L112,7,7:98286325:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.3e-06,0.000565067,Yes,No,No,,
+L113,7,7:100723515:T:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.3e-05,7.35682e-05,Yes,No,No,,
+L114,7,7:107416350:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00017,5.1466e-06,Yes,No,No,,
+L115,7,7:116850301:C:CA,,Yes,No,Below regional evidence threshold,Regional positive,3.5e-05,3.61993e-08,Yes,No,No,,
+L116,7,7:155231111:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.4e-05,6.70255e-05,Yes,No,No,,
+L117,7,7:158740015:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.3e-05,0.00114251,Yes,No,No,,
+L118,8,8:6750113:C:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.2e-06,1.89313e-05,Yes,No,No,,
+L119,8,8:9325848:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.7e-07,5.93595e-06,Yes,No,No,,
+L120,8,8:18415790:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.7e-05,4.72781e-05,Yes,No,No,,
+L121,8,8:22060578:A:C,,Yes,No,Below regional evidence threshold,Regional positive,7.4e-07,6.38263e-16,Yes,No,No,,
+L122,8,8:29167426:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.4e-05,2.1728e-05,Yes,No,No,,
+L123,8,8:54524964:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.6e-05,7.72698e-05,Yes,No,No,,
+L124,8,8:58479765:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.4e-06,0.000254326,Yes,No,No,,
+L125,8,8:73995060:A:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9e-06,9.22508e-05,Yes,No,No,,
+L126,8,8:75553674:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.1e-05,1.78176e-05,Yes,No,No,,
+L127,8,8:80445467:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.6e-05,0.000485546,Yes,No,No,,
+L128,8,8:115651671:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9e-05,0.000567388,Yes,No,No,,
+L129,8,8:125487789:C:G,,Yes,No,Regional positive,Regional positive,1.8e-10,1.08693e-13,Yes,Yes,No,TRIB1,
+L130,8,8:143969936:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.9e-05,3.7759e-07,Yes,No,No,,
+L131,9,9:2640759:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00013,0.00016349,Yes,Yes,No,VLDLR,
+L132,9,9:16900697:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.6e-05,3.99264e-06,Yes,No,No,,
+L133,9,9:19267442:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.7e-05,0.000111112,Yes,Yes,Yes,RPS6,RPS6
+L134,9,9:22090302:C:A,,Yes,No,Regional positive,Regional positive,3.4e-96,7.06318e-169,Yes,Yes,Yes,CDKN2A,CDKN2A
+L135,9,9:33853573:C:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.8e-05,9.8976e-06,Yes,No,No,,
+L136,9,9:75597512:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5e-05,1.18021e-05,Yes,No,No,,
+L137,,,,No,No,Unresolved LDL-C lead,Unresolved LDL-C lead,,,No,No,No,,
+L138,9,9:104899461:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00027,3.81461e-06,Yes,Yes,Yes,ABCA1,ABCA1
+L139,9,9:114371244:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.4e-05,1.60402e-05,Yes,No,No,,
+L140,9,9:121652743:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4e-05,3.15595e-07,Yes,No,No,,
+L141,9,9:128704210:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.3e-05,8.58559e-05,Yes,No,No,,
+L142,9,9:133266456:T:C,,Yes,Yes,Below regional evidence threshold,Regional positive,5.9e-05,6.96899e-09,Yes,No,No,,
+L143,9,9:136476953:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.1e-05,1.43632e-05,Yes,No,Yes,,NOTCH1
+L144,10,10:17217643:C:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.1e-05,5.18752e-05,Yes,No,No,,
+L145,10,10:50814012:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.2e-05,0.000425638,Yes,No,No,,
+L146,10,10:52773600:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00019,7.66249e-05,Yes,No,No,,
+L147,10,10:63368859:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8.8e-05,0.000415662,Yes,No,No,,
+L148,10,10:69334748:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.3e-05,4.55261e-05,Yes,No,No,,
+L149,10,10:72890170:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00039,0.000248496,Yes,No,No,,
+L150,10,10:80486993:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.4e-05,5.62885e-05,Yes,No,No,,
+L151,10,10:93079885:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00016,0.000126009,Yes,No,No,,
+L152,10,10:94311804:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1e-05,1.97661e-05,Yes,No,No,,
+L153,10,10:100315722:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.2e-05,2.67036e-06,Yes,No,No,,
+L154,10,10:102323196:G:A,,Yes,No,Below regional evidence threshold,Exact lead unavailable,8.3e-05,0.000635389,No,No,No,,
+L155,10,10:112180571:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.9e-05,3.20479e-05,Yes,No,No,,
+L156,10,10:116638373:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.1e-05,1.57536e-06,Yes,No,No,,
+L157,10,10:122945179:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.4e-07,1.46265e-06,Yes,No,No,,
+L158,11,11:1083291:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.3e-05,1.8068e-05,Yes,No,No,,
+L159,11,11:5679844:C:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.2e-05,2.60747e-05,Yes,No,No,,
+L160,11,11:18624121:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00025,1.09335e-05,Yes,No,Yes,,"LDHA,SAA1"
+L161,11,11:46349086:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3e-05,0.00011499,Yes,No,No,,
+L162,11,11:61802358:C:T,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,8e-05,5.26175e-06,Yes,No,No,,
+L163,11,11:63929911:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8e-06,3.95667e-07,Yes,No,No,,
+L164,11,11:65775268:G:A,,Yes,No,Below regional evidence threshold,Regional positive,2.7e-06,2.56224e-09,Yes,No,Yes,,"KAT5,RELA"
+L165,11,11:95723606:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.6e-06,1.44404e-06,Yes,No,No,,
+L166,11,11:116778201:G:C,,Yes,No,Below regional evidence threshold,Regional positive,4.8e-05,4.55093e-20,Yes,Yes,Yes,"APOA5,APOC3,ZPR1",APOA5
+L167,11,11:118702810:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8.7e-07,9.86348e-06,Yes,No,Yes,,KMT2A
+L168,11,11:122664700:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.5e-05,0.000108923,Yes,No,No,,
+L169,11,11:126380785:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.3e-05,5.19135e-05,Yes,No,No,,
+L170,12,12:509624:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.1e-05,3.96178e-06,Yes,No,No,,
+L171,12,12:4275678:T:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.9e-06,0.000160206,Yes,No,No,,
+L172,12,12:8946399:G:GAAC,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.1e-05,0.000227851,Yes,Yes,No,A2M,
+L173,12,12:20877031:G:A,,Yes,No,Below regional evidence threshold,Regional positive,7.1e-06,2.36091e-08,Yes,No,No,,
+L174,12,12:25255530:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.5e-05,8.94149e-06,Yes,Yes,Yes,KRAS,KRAS
+L175,12,12:40192493:T:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00021,1.00751e-05,Yes,Yes,Yes,LRRK2,LRRK2
+L176,12,12:50709850:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.3e-05,0.000109772,Yes,No,No,,
+L177,12,12:53399530:C:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.3e-06,2.46269e-06,Yes,Yes,No,SP1,
+L178,12,12:57252006:T:A,,Yes,No,Below regional evidence threshold,Regional positive,1.3e-05,1.87435e-08,Yes,No,No,,
+L179,12,12:71785666:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.8e-05,0.000120542,Yes,No,No,,
+L180,12,12:89465062:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00012,7.10837e-05,Yes,No,No,,
+L181,12,12:92408302:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00027,0.000331375,Yes,No,No,,
+L182,12,12:100456972:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8.6e-05,0.0004144,Yes,Yes,Yes,NR1H4,NR1H4
+L183,12,12:102408461:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.9e-05,0.000424444,Yes,Yes,Yes,IGF1,IGF1
+L184,12,12:105212290:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2e-05,2.9664e-07,Yes,No,No,,
+L185,12,12:108774739:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.3e-05,1.9761e-06,Yes,No,No,,
+L186,12,12:111446804:T:C,,Yes,Yes,Regional positive,Regional positive,1.3e-13,1.6338e-17,Yes,No,No,,
+L187,12,12:120978847:A:C,,Yes,Yes,Regional positive,Below regional evidence threshold,3e-11,9.40849e-06,Yes,Yes,No,HNF1A,
+L188,12,12:124831509:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.2e-08,5.19469e-07,Yes,Yes,Yes,SCARB1,SCARB1
+L189,12,12:132542436:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.7e-07,0.000181497,Yes,No,No,,
+L190,13,13:32394454:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.2e-05,0.000405649,Yes,Yes,Yes,BRCA2,BRCA2
+L191,13,13:41061165:C:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.3e-05,4.67003e-06,Yes,No,No,,
+L192,13,13:49501943:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.6e-05,7.90806e-07,Yes,No,No,,
+L193,13,13:51739059:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.2e-05,4.07953e-05,Yes,No,No,,
+L194,13,13:94565938:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.6e-05,0.000573416,Yes,No,No,,
+L195,13,13:110381357:C:T,,Yes,No,Regional positive,Regional positive,1.3e-09,2.58285e-25,Yes,No,No,,
+L196,13,13:113849020:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.9e-06,0.000100665,Yes,No,No,,
+L197,14,14:24402720:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,5.9e-05,2.40558e-05,Yes,No,No,,
+L198,14,14:34717488:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.6e-05,0.00049101,Yes,Yes,No,CFL2,
+L199,14,14:63772911:T:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00014,0.000785453,Yes,No,No,,
+L200,14,14:70350424:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2e-06,4.29161e-05,Yes,No,No,,
+L201,14,14:73783423:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.7e-05,0.000105653,Yes,No,No,,
+L202,14,14:89600290:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8.3e-05,3.29617e-05,Yes,No,No,,
+L203,14,14:94380925:T:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.3e-06,0.000582438,Yes,Yes,Yes,SERPINA1,SERPINA1
+L204,15,15:49180510:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00014,3.42279e-06,Yes,No,No,,
+L205,15,15:53447229:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.6e-05,0.000243848,Yes,No,No,,
+L206,15,15:57003381:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.4e-05,5.01926e-06,Yes,No,No,,
+L207,15,15:63479531:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.8e-06,2.95372e-06,Yes,No,No,,
+L208,15,15:74968046:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.2e-05,1.13433e-05,Yes,Yes,Yes,CYP1A2,SIN3A
+L209,15,15:76989069:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.2e-05,2.84158e-05,Yes,No,No,,
+L210,15,15:88559217:C:T,,Yes,No,Below regional evidence threshold,Regional positive,2.3e-06,6.48037e-40,Yes,No,No,,
+L211,15,15:101366984:A:G,,Yes,No,Below regional evidence threshold,Regional positive,4.5e-05,2.3985e-08,Yes,No,No,,
+L212,16,16:11612244:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8.1e-05,0.000404073,Yes,No,No,,
+L213,16,16:15036083:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8e-05,4.44898e-06,Yes,No,No,,
+L214,16,16:31009757:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00023,7.67556e-05,Yes,No,Yes,,ITGAM
+L215,16,16:56956804:C:A,,Yes,No,Below regional evidence threshold,Regional positive,1.9e-07,2.41229e-09,Yes,No,No,,
+L216,16,16:67604741:T:G,,Yes,No,Below regional evidence threshold,Exact lead unavailable,6.9e-05,1.69138e-05,No,Yes,Yes,CTCF,CTCF
+L217,16,16:72041694:A:T,,Yes,Yes,Below regional evidence threshold,Regional positive,1.3e-05,9.3994e-12,Yes,No,No,,
+L218,16,16:79329182:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.9e-05,5.79842e-06,Yes,No,No,,
+L219,16,16:83945712:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.1e-05,0.000285259,Yes,No,No,,
+L220,16,16:88468933:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.6e-07,7.41327e-05,Yes,No,No,,
+L221,17,17:2242035:A:G,,Yes,No,Regional positive,Regional positive,1.7e-09,9.8992e-15,Yes,No,No,,
+L222,17,17:4781933:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.2e-05,0.000262603,Yes,No,No,,
+L223,17,17:7166093:G:A,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,7.6e-05,5.43413e-05,Yes,Yes,Yes,DLG4,"POLR2A,SLC2A4"
+L224,17,17:18222531:T:C,,Yes,No,Below regional evidence threshold,Regional positive,5.3e-05,1.64608e-08,Yes,No,Yes,,SREBF1
+L225,17,17:28367840:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7e-05,3.89144e-05,Yes,No,Yes,,RPL23A
+L226,17,17:38911008:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.7e-05,0.000163648,Yes,No,No,,
+L227,17,17:42394634:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.8e-06,0.000146208,Yes,Yes,Yes,STAT3,"ACLY,STAT3"
+L228,17,17:43848758:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.4e-05,0.00011145,Yes,No,No,,
+L229,17,17:47655239:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.4e-05,2.82508e-06,Yes,Yes,No,"ITGB3,KPNB1",
+L230,17,17:59833869:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.7e-05,1.70004e-05,Yes,No,Yes,,CLTC
+L231,17,17:69085137:A:G,,Yes,Yes,Below regional evidence threshold,Regional positive,5.9e-05,1.02982e-08,Yes,No,No,,
+L232,17,17:75771356:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00013,1.05359e-07,Yes,Yes,Yes,"ACOX1,H3-3B",H3-3B
+L233,17,17:78391282:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.2e-05,1.11841e-05,Yes,No,No,,
+L234,17,17:83043976:TAA:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.6e-05,0.000124695,Yes,No,No,,
+L235,18,18:3451541:GA:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.7e-05,0.00077732,Yes,No,No,,
+L236,18,18:44389106:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00019,5.24445e-07,Yes,No,No,,
+L237,18,18:49583585:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,8.8e-06,1.72294e-05,Yes,Yes,No,LIPG,
+L238,18,18:80065981:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.6e-05,0.000296756,Yes,No,No,,
+L239,19,19:808742:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.4e-05,1.55064e-06,Yes,No,No,,
+L240,19,19:2791626:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00014,2.65675e-05,Yes,No,No,,
+L241,19,19:4478065:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.9e-05,7.15254e-05,Yes,No,No,,
+L242,19,19:5840608:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.4e-05,0.00028121,Yes,No,No,,
+L243,19,19:7780538:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.4e-05,8.30405e-05,Yes,No,No,,
+L244,19,19:11086922:G:T,,Yes,Yes,Regional positive,Regional positive,1.3e-16,3.46497e-31,Yes,Yes,Yes,"CARM1,SMARCA4",SMARCA4
+L245,19,19:19268740:C:T,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,0.0001,9.76293e-08,Yes,No,No,,
+L246,19,19:33380000:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.4e-06,7.3188e-05,Yes,No,Yes,,CEBPA
+L247,19,19:35204280:T:A,,Yes,No,Below regional evidence threshold,Exact lead unavailable,0.00012,0.000196313,No,No,No,,
+L248,19,19:37828629:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.5e-05,0.000141791,Yes,No,No,,
+L249,19,19:44908822:C:T,,Yes,Yes,Regional positive,Regional positive,2e-22,9.44278e-35,Yes,Yes,Yes,"APOE,TOMM40",APOE
+L250,19,19:48703160:A:G,,Yes,Yes,Below regional evidence threshold,Below regional evidence threshold,1.4e-05,0.000215194,Yes,No,No,,
+L251,19,19:54171009:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.1e-05,1.62832e-05,Yes,No,No,,
+L252,19,19:58139929:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00012,0.000579162,Yes,No,Yes,,TRIM28
+L253,20,20:5545386:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.8e-05,8.8536e-05,Yes,No,No,,
+L254,20,20:12978039:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.3e-05,0.000477903,Yes,No,No,,
+L255,20,20:17864040:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.5e-07,0.000417551,Yes,No,No,,
+L256,20,20:25226018:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.6e-05,0.000118973,Yes,No,No,,
+L257,20,20:35567019:G:C,,Yes,No,Below regional evidence threshold,Regional positive,1.1e-05,2.33131e-12,Yes,No,No,,
+L258,20,20:40551182:G:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.6e-05,1.28156e-07,Yes,No,No,,
+L259,20,20:44413724:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.8e-06,5.3749e-05,Yes,Yes,Yes,HNF4A,HNF4A
+L260,20,20:46120612:T:C,,Yes,No,Below regional evidence threshold,Regional positive,9.4e-05,8.92976e-09,Yes,Yes,Yes,CD40,MMP9
+L261,20,20:48966347:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6.1e-06,1.01207e-05,Yes,No,No,,
+L262,20,20:53919886:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.1e-05,9.08364e-05,Yes,No,No,,
+L263,20,20:64080700:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,3.3e-07,1.23504e-06,Yes,No,No,,
+L264,21,21:31686258:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,4.8e-05,2.05036e-05,Yes,No,Yes,,SOD1
+L265,21,21:39178057:T:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1.1e-05,3.85221e-05,Yes,No,No,,
+L266,21,21:44829837:A:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.9e-05,1.45764e-06,Yes,No,No,,
+L267,22,22:17953028:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,1e-05,6.91067e-06,Yes,No,No,,
+L268,22,22:29807844:G:A,,Yes,No,Below regional evidence threshold,Regional positive,1.2e-05,2.36091e-08,Yes,No,No,,
+L269,22,22:32015830:T:C,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,6e-05,6.08569e-06,Yes,No,No,,
+L270,22,22:35312797:C:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,9.7e-05,9.10563e-05,Yes,No,No,,
+L271,22,22:40831082:C:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.6e-06,8.61966e-06,Yes,No,Yes,,"EP300,RBX1"
+L272,22,22:43928975:G:A,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,7.8e-06,3.6999e-06,Yes,No,No,,
+L273,22,22:45600418:A:G,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,2.8e-06,0.000166161,Yes,No,No,,
+L274,22,22:50432191:G:T,,Yes,No,Below regional evidence threshold,Below regional evidence threshold,0.00018,5.86611e-05,Yes,No,No,,

@@ -1,0 +1,28 @@
+package:
+  name: ejmhg-metaxcan
+  version: "0.8.1"
+
+source:
+  url: https://codeload.github.com/hakyimlab/MetaXcan/tar.gz/refs/tags/v0.8.1
+  fn: metaxcan-v0.8.1.tar.gz
+  sha256: 3a6e1ceefef8961e10b4096e6768577ee46c67a8273087eb2d88e17be2d9f1d3
+
+build:
+  number: 0
+  script:
+    - mkdir -p "$PREFIX/bin" "$PREFIX/libexec/metaxcan"
+    - cp -R software/*.py software/metax "$PREFIX/libexec/metaxcan/"
+    - install -m 755 "$RECIPE_DIR/spredixcan" "$PREFIX/bin/spredixcan"
+
+requirements:
+  run:
+    - python =3.11
+    - numpy =1.26
+    - scipy =1.12
+    - pandas =2.2
+    - statsmodels =0.14
+
+about:
+  home: https://github.com/hakyimlab/MetaXcan
+  license: MIT
+  license_file: LICENSE

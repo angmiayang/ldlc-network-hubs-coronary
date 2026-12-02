@@ -1,0 +1,13 @@
+name: ejmhg-ldl
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.13
+  - htslib
+  - r-base
+  - r-coloc
+  - r-susier
+  - r-igraph
+  - ucsc-liftover

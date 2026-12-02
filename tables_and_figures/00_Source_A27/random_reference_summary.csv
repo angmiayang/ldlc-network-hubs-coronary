@@ -1,0 +1,15 @@
+Random gene-set references for regional coronary coverage
+Scope,One row per cohort and reference in the full assessable set at ±500 kb.
+Data source,"GLGC 2021 European LDL-C excluding UK Biobank, download verified 2026-11-25 UTC."
+Data source,"Human STRING v12.0 association scores and preferred protein names, download verified 2026-11-26 UTC."
+Data source,"UKB-TOPMed PheWeb coronary atherosclerosis (phecode 411.4), download verified 2026-11-26 UTC."
+Data source,"FinnGen R13 coronary atherosclerosis (I9_CORATHER), download verified 2026-11-26 UTC."
+Abbreviations,LDL-C = low-density lipoprotein cholesterol.
+Matching,Exact matching preserves the hub counts within strata of unweighted degree and number of nominated non-control loci. Both references may contain hub genes.
+Intervals,"Unadjusted 95% percentile intervals from 2,000 paired chromosome-block resamples (seed 43042, type 7 quantiles)."
+
+Coronary cohort,Assessable set,Window half-width in kilobases,Random reference,Genes per draw,Random draws,Random draw seed,Connected candidate genes,Assessable loci,Positive loci,Positive loci covered by HUBS,Reference 2.5th percentile,Reference median,Reference 97.5th percentile,HUBS midrank percentile,Lower 95% percentile limit,Upper 95% percentile limit,Median genes shared with HUBS,Valid bootstrap draws
+PheWeb 411.4,Full assessable set,500,Uniform,53,10000,43042,469,266,14,7,3,5,8,86.65,27.85475,98.79,6,2000
+PheWeb 411.4,Full assessable set,500,Exact matched,53,10000,43043,469,266,14,7,4,6,8,84.08,45.245,90.93,39,2000
+FinnGen R13,Full assessable set,500,Uniform,53,10000,43042,469,263,36,11,6,10,14,64.75,17.38475,94.465,6,2000
+FinnGen R13,Full assessable set,500,Exact matched,53,10000,43043,469,263,36,11,9,12,14,29.255,4.469875,83.8185,39,2000

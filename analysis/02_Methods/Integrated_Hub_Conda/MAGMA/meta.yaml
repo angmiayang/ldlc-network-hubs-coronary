@@ -1,0 +1,20 @@
+package:
+  name: ejmhg-magma
+  version: "1.10"
+
+source:
+  url: https://vu.data.surf.nl/index.php/s/1OOi7bxLWef0GwY/download
+  fn: magma_source_v1.10.zip
+  sha256: c744c662204e6888f007b1db2c54d608545f2e71a73e5b42bf43102597c178af
+
+build:
+  number: 1
+  script:
+    - make -j1 CXX=/usr/bin/clang++ CXX_FLAGS='-w -O2 -std=c++11 -DEIGEN_DONT_VECTORIZE -I src/eigen -I src/boost/boost_1_74_0'
+    - mkdir -p "$PREFIX/bin"
+    - install -m 755 magma "$PREFIX/bin/magma"
+
+about:
+  home: https://cncr.nl/research/magma/
+  license: Proprietary
+  summary: Private local build of the unchanged MAGMA source. Redistribution is prohibited.

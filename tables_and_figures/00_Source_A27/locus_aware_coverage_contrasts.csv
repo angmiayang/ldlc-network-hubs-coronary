@@ -1,0 +1,292 @@
+Coronary coverage and yield for locus-aware shortlists
+Scope,One row per estimate or paired contrast in a cohort's full assessable set at ±500 kb.
+Data source,"GLGC 2021 European LDL-C excluding UK Biobank, download verified 2026-11-25 UTC."
+Data source,"GENCODE v49 GRCh38 annotation and reference, download verified 2026-11-26 UTC."
+Data source,"Human STRING v12.0 association scores and preferred protein names, download verified 2026-11-26 UTC."
+Data source,"UKB-TOPMed PheWeb coronary atherosclerosis (phecode 411.4), download verified 2026-11-26 UTC."
+Data source,"FinnGen R13 coronary atherosclerosis (I9_CORATHER), download verified 2026-11-26 UTC."
+Abbreviations,LDL-C = low-density lipoprotein cholesterol.
+Measures,Coverage divides covered positives by all positive loci. Positive yield divides covered positives by the number of assessable loci represented by the list. Reserved controls are excluded.
+Intervals,"Unadjusted 95% percentile intervals from 2,000 paired chromosome-block resamples (seed 43042, type 7 quantiles)."
+
+Row type,Cohort,Coronary outcome,Metric,Shortlist,Reference shortlist,Assessable loci,Positive loci,Shortlist represented loci,Shortlist covered positives,Shortlist denominator,Reference represented loci,Reference covered positives,Reference denominator,Shortlist estimate (%),Reference estimate (%),Difference (percentage points),95% interval lower bound,95% interval upper bound,Contributing chromosomes,Valid bootstrap draws,Interval relative to zero
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,HUBS,,266,14,41,7,14,,,,50,,,23.0769230769231,78.5714285714286,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,HUBS,,266,14,41,7,41,,,,17.0731707317073,,,6.97674418604651,31.25,18,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,DISCOVERY,,266,14,19,7,14,,,,50,,,23.0769230769231,75,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,DISCOVERY,,266,14,19,7,19,,,,36.8421052631579,,,13.6287878787879,55.5555555555556,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,TOP_LOCI,,266,14,51,8,14,,,,57.1428571428572,,,29.9642857142857,81.25,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,TOP_LOCI,,266,14,51,8,51,,,,15.6862745098039,,,6.25,25.5847176079734,17,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,LOCUS_HUBS,,266,14,51,7,14,,,,50,,,23.0769230769231,78.5714285714286,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,LOCUS_HUBS,,266,14,51,7,51,,,,13.7254901960784,,,5.40184921763869,25,19,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,UNION,,266,14,52,9,14,,,,64.2857142857143,,,38.4615384615385,86.6666666666667,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,UNION,,266,14,52,9,52,,,,17.3076923076923,,,8.16326530612245,26.0021739130435,19,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,DISCOVERY_U,,266,14,35,7,14,,,,50,,,23.0769230769231,75,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,DISCOVERY_U,,266,14,35,7,35,,,,20,,,5.88235294117647,34.486074270557,14,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,HUBS_U,,266,14,71,8,14,,,,57.1428571428572,,,33.3333333333333,78.5714285714286,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,HUBS_U,,266,14,71,8,71,,,,11.2676056338028,,,4.9160497091486,19.4029850746269,21,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Coverage,TOP_LOCI_U,,266,14,96,10,14,,,,71.4285714285714,,,36.3636363636364,93.75,10,2000,
+List estimate,PheWeb 411.4,Regional coronary evidence,Positive yield,TOP_LOCI_U,,266,14,96,10,96,,,,10.4166666666667,,,3.94483805668016,16.6666666666667,19,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,HUBS,,266,63,41,16,63,,,,25.3968253968254,,,13.7931034482759,36.1119477911647,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,HUBS,,266,63,41,16,41,,,,39.0243902439024,,,25,52.5069444444444,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,DISCOVERY,,266,63,19,12,63,,,,19.0476190476191,,,8.62068965517242,30.9110115236876,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,DISCOVERY,,266,63,19,12,19,,,,63.1578947368421,,,40,81.8181818181818,10,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,TOP_LOCI,,266,63,51,28,63,,,,44.4444444444444,,,28.8135593220339,59.3220338983051,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,TOP_LOCI,,266,63,51,28,51,,,,54.9019607843137,,,37.9287045666356,70.2727727727728,17,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,,266,63,51,18,63,,,,28.5714285714286,,,17.2413793103448,39.7063859790491,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,,266,63,51,18,51,,,,35.2941176470588,,,23.4024822695036,47.3717105263158,19,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,UNION,,266,63,52,21,63,,,,33.3333333333333,,,20.3695856873823,46.1574074074074,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,UNION,,266,63,52,21,52,,,,40.3846153846154,,,28.5714285714286,51.0204081632653,19,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,DISCOVERY_U,,266,63,35,19,63,,,,30.1587301587302,,,16.3589572192513,44.8275862068966,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,DISCOVERY_U,,266,63,35,19,35,,,,54.2857142857143,,,34.7784280936455,70.9698641765705,14,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,HUBS_U,,266,63,71,23,63,,,,36.5079365079365,,,26.2276166456494,46.1567164179104,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,HUBS_U,,266,63,71,23,71,,,,32.3943661971831,,,22.9508196721311,42.3076923076923,21,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Coverage,TOP_LOCI_U,,266,63,96,35,63,,,,55.5555555555556,,,41.2698412698413,69.2307692307692,18,2000,
+List estimate,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,TOP_LOCI_U,,266,63,96,35,96,,,,36.4583333333333,,,28.048495555049,44.4469696969697,19,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,HUBS,,266,14,41,8,14,,,,57.1428571428572,,,30.7692307692308,84.6153846153846,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,HUBS,,266,14,41,8,41,,,,19.5121951219512,,,7.5,32.5,18,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,DISCOVERY,,266,14,19,7,14,,,,50,,,25,70.5882352941177,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,DISCOVERY,,266,14,19,7,19,,,,36.8421052631579,,,12.5,56.25,10,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,TOP_LOCI,,266,14,51,11,14,,,,78.5714285714286,,,50,94.7368421052632,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,TOP_LOCI,,266,14,51,11,51,,,,21.5686274509804,,,9.52380952380952,32.1457373271889,17,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,,266,14,51,8,14,,,,57.1428571428572,,,30.7692307692308,84.6153846153846,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,,266,14,51,8,51,,,,15.6862745098039,,,5.71428571428571,26.5340136054422,19,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,UNION,,266,14,52,9,14,,,,64.2857142857143,,,36.3636363636364,85.7380952380951,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,UNION,,266,14,52,9,52,,,,17.3076923076923,,,6.66666666666667,27.0833333333333,19,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,DISCOVERY_U,,266,14,35,9,14,,,,64.2857142857143,,,36.3636363636364,85.7142857142857,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,DISCOVERY_U,,266,14,35,9,35,,,,25.7142857142857,,,10.5263157894737,38.8888888888889,14,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,HUBS_U,,266,14,71,8,14,,,,57.1428571428572,,,30.7692307692308,84.6153846153846,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,HUBS_U,,266,14,71,8,71,,,,11.2676056338028,,,3.9209320091673,19.4845779220779,21,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,TOP_LOCI_U,,266,14,96,11,14,,,,78.5714285714286,,,50,94.7368421052632,9,2000,
+List estimate,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,TOP_LOCI_U,,266,14,96,11,96,,,,11.4583333333333,,,4.76050420168067,17.021670606777,19,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,HUBS,,266,19,41,10,19,,,,52.6315789473684,,,33.3333333333333,77.2853535353535,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,HUBS,,266,19,41,10,41,,,,24.390243902439,,,13.0434782608696,38.3019639934533,18,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,DISCOVERY,,266,19,19,7,19,,,,36.8421052631579,,,15.3846153846154,58.8235294117647,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,DISCOVERY,,266,19,19,7,19,,,,36.8421052631579,,,13.6287878787879,55.5555555555556,10,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,TOP_LOCI,,266,19,51,11,19,,,,57.8947368421053,,,38.4375,75,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,TOP_LOCI,,266,19,51,11,51,,,,21.5686274509804,,,10,32.6540423861852,17,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,LOCUS_HUBS,,266,19,51,10,19,,,,52.6315789473684,,,33.3333333333333,77.2853535353535,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,LOCUS_HUBS,,266,19,51,10,51,,,,19.6078431372549,,,10,31.1111111111111,19,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,UNION,,266,19,52,12,19,,,,63.1578947368421,,,41.1764705882353,86.6666666666667,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,UNION,,266,19,52,12,52,,,,23.0769230769231,,,11.997619047619,33.3333333333333,19,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,DISCOVERY_U,,266,19,35,9,19,,,,47.3684210526316,,,25,69.5652173913044,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,DISCOVERY_U,,266,19,35,9,35,,,,25.7142857142857,,,10.3362068965517,40.4799107142857,14,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,HUBS_U,,266,19,71,10,19,,,,52.6315789473684,,,33.3333333333333,77.2853535353535,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,HUBS_U,,266,19,71,10,71,,,,14.0845070422535,,,6.66666666666667,23.0769230769231,21,2000,
+List estimate,PheWeb 411.4,Colocalisation,Coverage,TOP_LOCI_U,,266,19,96,14,19,,,,73.6842105263158,,,52.9411764705882,89.4736842105263,11,2000,
+List estimate,PheWeb 411.4,Colocalisation,Positive yield,TOP_LOCI_U,,266,19,96,14,96,,,,14.5833333333333,,,6.66666666666667,21.4967370286819,19,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,HUBS,,266,14,41,7,14,,,,50,,,18.75,84.6153846153846,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,HUBS,,266,14,41,7,41,,,,17.0731707317073,,,5.55555555555556,31.25,18,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,DISCOVERY,,266,14,19,6,14,,,,42.8571428571429,,,20,66.6666666666667,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,DISCOVERY,,266,14,19,6,19,,,,31.5789473684211,,,12.5,44.4444444444444,10,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,TOP_LOCI,,266,14,51,10,14,,,,71.4285714285714,,,46.1538461538462,92.3076923076923,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,TOP_LOCI,,266,14,51,10,51,,,,19.6078431372549,,,9.375,28.3333333333333,17,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,,266,14,51,7,14,,,,50,,,18.75,84.6153846153846,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,,266,14,51,7,51,,,,13.7254901960784,,,4.25531914893617,25.0105932203389,19,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,UNION,,266,14,52,8,14,,,,57.1428571428572,,,30.7692307692308,84.6153846153846,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,UNION,,266,14,52,8,52,,,,15.3846153846154,,,6,24.4455782312925,19,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,DISCOVERY_U,,266,14,35,8,14,,,,57.1428571428572,,,30.7692307692308,83.3333333333333,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,DISCOVERY_U,,266,14,35,8,35,,,,22.8571428571429,,,9.375,35.7188644688645,14,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,HUBS_U,,266,14,71,7,14,,,,50,,,18.75,84.6153846153846,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,HUBS_U,,266,14,71,7,71,,,,9.85915492957746,,,2.8169014084507,18.6056365786362,21,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Coverage,TOP_LOCI_U,,266,14,96,11,14,,,,78.5714285714286,,,60,93.7591911764705,9,2000,
+List estimate,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,TOP_LOCI_U,,266,14,96,11,96,,,,11.4583333333333,,,5.61641697877653,16.8226612380864,19,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,HUBS,,263,36,40,11,36,,,,30.5555555555556,,,15.625,46.1585365853658,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,HUBS,,263,36,40,11,40,,,,27.5,,,12.9011579818031,48.1513409961686,17,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,DISCOVERY,,263,36,19,10,36,,,,27.7777777777778,,,13.5135135135135,41.1764705882353,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,DISCOVERY,,263,36,19,10,19,,,,52.6315789473684,,,34.6153846153846,72.7272727272727,10,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,TOP_LOCI,,263,36,51,14,36,,,,38.8888888888889,,,25,52.9411764705882,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,TOP_LOCI,,263,36,51,14,51,,,,27.4509803921569,,,17.9464285714286,37.7368972746331,17,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,LOCUS_HUBS,,263,36,50,13,36,,,,36.1111111111111,,,18.75,55.5555555555556,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,LOCUS_HUBS,,263,36,50,13,50,,,,26,,,12.8191489361702,42.2222222222222,19,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,UNION,,263,36,51,16,36,,,,44.4444444444444,,,29.7297297297297,59.375,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,UNION,,263,36,51,16,51,,,,31.3725490196078,,,20.6337535014006,43.59375,19,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,DISCOVERY_U,,263,36,35,12,36,,,,33.3333333333333,,,20,45.9511434511434,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,DISCOVERY_U,,263,36,35,12,35,,,,34.2857142857143,,,21.7361927144536,48.7179487179487,14,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,HUBS_U,,263,36,69,17,36,,,,47.2222222222222,,,28.203125,67.5675675675676,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,HUBS_U,,263,36,69,17,69,,,,24.6376811594203,,,13.8448275862069,36.5384615384615,21,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Coverage,TOP_LOCI_U,,263,36,96,19,36,,,,52.7777777777778,,,35.7085253456221,67.7448156682028,18,2000,
+List estimate,FinnGen R13,Regional coronary evidence,Positive yield,TOP_LOCI_U,,263,36,96,19,96,,,,19.7916666666667,,,12.9402277039848,25.3978696741855,19,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,HUBS,,263,72,40,18,72,,,,25,,,14.7722615499255,34.8507667031763,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,HUBS,,263,72,40,18,40,,,,45,,,32.258064516129,57.6944444444444,17,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,DISCOVERY,,263,72,19,11,72,,,,15.2777777777778,,,6.94324712643678,24,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,DISCOVERY,,263,72,19,11,19,,,,57.8947368421053,,,36.3636363636364,76.0047619047619,10,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,TOP_LOCI,,263,72,51,25,72,,,,34.7222222222222,,,21.249053030303,46.875,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,TOP_LOCI,,263,72,51,25,51,,,,49.0196078431373,,,33.3333333333333,64.1543126684636,17,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,,263,72,50,22,72,,,,30.5555555555556,,,19.6969696969697,41.1764705882353,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,,263,72,50,22,50,,,,44,,,33.3333333333333,55.5555555555556,19,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,UNION,,263,72,51,23,72,,,,31.9444444444444,,,22.2222222222222,40.8643507030604,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,UNION,,263,72,51,23,51,,,,45.0980392156863,,,35.7142857142857,54.7619047619048,19,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,DISCOVERY_U,,263,72,35,17,72,,,,23.6111111111111,,,12.7265512265512,33.7504058441558,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,DISCOVERY_U,,263,72,35,17,35,,,,48.5714285714286,,,29.6296296296296,66.6666666666667,14,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,HUBS_U,,263,72,69,27,72,,,,37.5,,,28.1679137323944,46.7741935483871,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,HUBS_U,,263,72,69,27,69,,,,39.1304347826087,,,30.5543785310734,48.3346774193548,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Coverage,TOP_LOCI_U,,263,72,96,36,72,,,,50,,,33.783345033345,65.0607190667432,21,2000,
+List estimate,FinnGen R13,Nominal lead-sign concordance,Positive yield,TOP_LOCI_U,,263,72,96,36,96,,,,37.5,,,27.3809523809524,46.5363356724022,19,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,HUBS,,263,28,40,10,28,,,,35.7142857142857,,,16.6666666666667,53.125,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,HUBS,,263,28,40,10,40,,,,25,,,11.7647058823529,40.7478632478632,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,DISCOVERY,,263,28,19,10,28,,,,35.7142857142857,,,17.3913043478261,55.1724137931035,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,DISCOVERY,,263,28,19,10,19,,,,52.6315789473684,,,33.3333333333333,68.1818181818182,10,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,TOP_LOCI,,263,28,51,17,28,,,,60.7142857142857,,,41.3793103448276,79.3275862068965,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,TOP_LOCI,,263,28,51,17,51,,,,33.3333333333333,,,22.9119318181818,44.6438069908815,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,,263,28,50,12,28,,,,42.8571428571429,,,24,60,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,,263,28,50,12,50,,,,24,,,13.1147540983607,36.9628412537917,19,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,UNION,,263,28,51,15,28,,,,53.5714285714286,,,37.5,67.741935483871,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,UNION,,263,28,51,15,51,,,,29.4117647058824,,,19.3548387096774,41.0267857142857,19,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,DISCOVERY_U,,263,28,35,13,28,,,,46.4285714285714,,,28.5714285714286,64.0071428571428,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,DISCOVERY_U,,263,28,35,13,35,,,,37.1428571428572,,,23.0769230769231,52.9441776710684,14,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,HUBS_U,,263,28,69,14,28,,,,50,,,30.7692307692308,67.741935483871,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,HUBS_U,,263,28,69,14,69,,,,20.2898550724638,,,11.1077235772358,30.7692307692308,21,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Coverage,TOP_LOCI_U,,263,28,96,19,28,,,,67.8571428571429,,,50,83.8709677419355,17,2000,
+List estimate,FinnGen R13,Adjusted lead-sign concordance,Positive yield,TOP_LOCI_U,,263,28,96,19,96,,,,19.7916666666667,,,13.265306122449,27.1866725507502,19,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,HUBS,,263,18,40,8,18,,,,44.4444444444444,,,24.9632352941177,63.1578947368421,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,HUBS,,263,18,40,8,40,,,,20,,,7.54716981132076,37.9351395730706,17,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,DISCOVERY,,263,18,19,7,18,,,,38.8888888888889,,,12.5,65.2173913043478,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,DISCOVERY,,263,18,19,7,19,,,,36.8421052631579,,,11.1111111111111,57.1428571428572,10,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,TOP_LOCI,,263,18,51,12,18,,,,66.6666666666667,,,43.75,89.4736842105263,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,TOP_LOCI,,263,18,51,12,51,,,,23.5294117647059,,,13.9988372093023,33.9622641509434,17,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,LOCUS_HUBS,,263,18,50,10,18,,,,55.5555555555556,,,35.7142857142857,75,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,LOCUS_HUBS,,263,18,50,10,50,,,,20,,,10,33.3333333333333,19,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,UNION,,263,18,51,11,18,,,,61.1111111111111,,,35.7142857142857,80.952380952381,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,UNION,,263,18,51,11,51,,,,21.5686274509804,,,10.5263157894737,34.8837209302326,19,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,DISCOVERY_U,,263,18,35,8,18,,,,44.4444444444444,,,17.6470588235294,72.0055555555555,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,DISCOVERY_U,,263,18,35,8,35,,,,22.8571428571429,,,7.89344685242518,40,14,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,HUBS_U,,263,18,69,11,18,,,,61.1111111111111,,,42.8571428571429,81.25,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,HUBS_U,,263,18,69,11,69,,,,15.9420289855072,,,8.50973674720519,25.5813953488372,21,2000,
+List estimate,FinnGen R13,Colocalisation,Coverage,TOP_LOCI_U,,263,18,96,13,18,,,,72.2222222222222,,,50,94.4444444444444,13,2000,
+List estimate,FinnGen R13,Colocalisation,Positive yield,TOP_LOCI_U,,263,18,96,13,96,,,,13.5416666666667,,,7.60835167859109,20,19,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,HUBS,,263,15,40,6,15,,,,40,,,13.3333333333333,64.2857142857143,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,HUBS,,263,15,40,6,40,,,,15,,,3.44827586206897,33.3333333333333,17,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,DISCOVERY,,263,15,19,6,15,,,,40,,,8.33333333333333,66.6666666666667,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,DISCOVERY,,263,15,19,6,19,,,,31.5789473684211,,,6.25,53.3333333333333,10,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,TOP_LOCI,,263,15,51,11,15,,,,73.3333333333333,,,46.1538461538462,93.3333333333333,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,TOP_LOCI,,263,15,51,11,51,,,,21.5686274509804,,,12.1951219512195,32,17,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,,263,15,50,8,15,,,,53.3333333333333,,,26.6666666666667,78.5714285714286,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,,263,15,50,8,50,,,,16,,,5.79710144927536,30.616169544741,19,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,UNION,,263,15,51,8,15,,,,53.3333333333333,,,23.0769230769231,77.7777777777778,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,UNION,,263,15,51,8,51,,,,15.6862745098039,,,4.54545454545455,30.952380952381,19,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,DISCOVERY_U,,263,15,35,7,15,,,,46.6666666666667,,,16.6666666666667,72.7424242424242,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,DISCOVERY_U,,263,15,35,7,35,,,,20,,,5.26315789473684,37.1428571428572,14,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,HUBS_U,,263,15,69,9,15,,,,60,,,34.9583333333333,85.7142857142857,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,HUBS_U,,263,15,69,9,69,,,,13.0434782608696,,,5.26088929219601,23.2142857142857,21,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Coverage,TOP_LOCI_U,,263,15,96,11,15,,,,73.3333333333333,,,46.1538461538462,93.3333333333333,12,2000,
+List estimate,FinnGen R13,Direction-concordant colocalisation,Positive yield,TOP_LOCI_U,,263,15,96,11,96,,,,11.4583333333333,,,5.79585207396302,18.1818181818182,19,2000,
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Coverage,LOCUS_HUBS,DISCOVERY,266,14,51,7,14,19,7,14,50,50,0,-25,30.0192307692307,10,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Coverage,LOCUS_HUBS,HUBS,266,14,51,7,14,41,7,14,50,50,0,0,0,10,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Coverage,LOCUS_HUBS,TOP_LOCI,266,14,51,7,14,51,8,14,50,57.1428571428572,-7.14285714285715,-26.6666666666667,16.6666666666667,10,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Coverage,UNION,DISCOVERY_U,266,14,52,9,14,35,7,14,64.2857142857143,50,14.2857142857143,0,36.3636363636364,10,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Coverage,UNION,HUBS_U,266,14,52,9,14,71,8,14,64.2857142857143,57.1428571428572,7.14285714285715,0,21.4285714285714,10,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Coverage,UNION,TOP_LOCI_U,266,14,52,9,14,96,10,14,64.2857142857143,71.4285714285714,-7.14285714285714,-26.6666666666667,18.1818181818182,10,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Positive yield,LOCUS_HUBS,DISCOVERY,266,14,51,7,51,19,7,19,13.7254901960784,36.8421052631579,-23.1166150670795,-43.5071296122021,-2.59796099290781,20,2000,below zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Positive yield,LOCUS_HUBS,HUBS,266,14,51,7,51,41,7,41,13.7254901960784,17.0731707317073,-3.34768053562889,-7.4122813990461,-0.969668608715515,19,2000,below zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Positive yield,LOCUS_HUBS,TOP_LOCI,266,14,51,7,51,51,8,51,13.7254901960784,15.6862745098039,-1.96078431372549,-11.6062629239602,7.12725102656706,21,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Positive yield,UNION,DISCOVERY_U,266,14,52,9,52,35,7,35,17.3076923076923,20,-2.69230769230769,-14.2375639759361,6.88392818609469,20,2000,contains zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Positive yield,UNION,HUBS_U,266,14,52,9,52,71,8,71,17.3076923076923,11.2676056338028,6.04008667388949,2.53117164898746,9.06471115091805,21,2000,above zero
+Paired contrast,PheWeb 411.4,Regional coronary evidence,Positive yield,UNION,TOP_LOCI_U,266,14,52,9,52,96,10,96,17.3076923076923,10.4166666666667,6.89102564102564,2.24026346170751,12.4617433414044,20,2000,above zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,DISCOVERY,266,63,51,18,63,19,12,63,28.5714285714286,19.0476190476191,9.52380952380953,-3.03146853146853,21.3357142857143,18,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,HUBS,266,63,51,18,63,41,16,63,28.5714285714286,25.3968253968254,3.17460317460318,0,8.16410170625627,18,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,TOP_LOCI,266,63,51,18,63,51,28,63,28.5714285714286,44.4444444444444,-15.8730158730159,-32.7868852459016,3.33474576271186,18,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Coverage,UNION,DISCOVERY_U,266,63,52,21,63,35,19,63,33.3333333333333,30.1587301587302,3.17460317460318,-10.0042372881356,16.6666666666667,18,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Coverage,UNION,HUBS_U,266,63,52,21,63,71,23,63,33.3333333333333,36.5079365079365,-3.17460317460317,-12.9067321178121,6.25,18,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Coverage,UNION,TOP_LOCI_U,266,63,52,21,63,96,35,63,33.3333333333333,55.5555555555556,-22.2222222222222,-37.7394225271584,-4.34627329192548,18,2000,below zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,DISCOVERY,266,63,51,18,51,19,12,19,35.2941176470588,63.1578947368421,-27.8637770897833,-53.0395907445884,-1.94391025641026,20,2000,below zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,HUBS,266,63,51,18,51,41,16,41,35.2941176470588,39.0243902439024,-3.73027259684361,-9.71493506493507,1.98114645651174,19,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,TOP_LOCI,266,63,51,18,51,51,28,51,35.2941176470588,54.9019607843137,-19.6078431372549,-39.7053276832503,1.07240666219537,21,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,UNION,DISCOVERY_U,266,63,52,21,52,35,19,35,40.3846153846154,54.2857142857143,-13.9010989010989,-29.7740231259968,2.19424763832658,20,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,UNION,HUBS_U,266,63,52,21,52,71,23,71,40.3846153846154,32.3943661971831,7.99024918743229,-0.817616213369334,16.6306356245381,21,2000,contains zero
+Paired contrast,PheWeb 411.4,Nominal lead-sign concordance,Positive yield,UNION,TOP_LOCI_U,266,63,52,21,52,96,35,96,40.3846153846154,36.4583333333333,3.92628205128205,-6.04878769708686,12.0266521796058,20,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,DISCOVERY,266,14,51,8,14,19,7,14,57.1428571428572,50,7.14285714285715,-14.2857142857143,36.3636363636364,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,HUBS,266,14,51,8,14,41,8,14,57.1428571428572,57.1428571428572,0,0,0,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,TOP_LOCI,266,14,51,8,14,51,11,14,57.1428571428572,78.5714285714286,-21.4285714285714,-50,14.2857142857143,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,UNION,DISCOVERY_U,266,14,52,9,14,35,9,14,64.2857142857143,64.2857142857143,0,-28.5714285714286,30.0192307692307,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,UNION,HUBS_U,266,14,52,9,14,71,8,14,64.2857142857143,57.1428571428572,7.14285714285715,0,18.75,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Coverage,UNION,TOP_LOCI_U,266,14,52,9,14,96,11,14,64.2857142857143,78.5714285714286,-14.2857142857143,-38.4615384615385,14.2857142857143,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,DISCOVERY,266,14,51,8,51,19,7,19,15.6862745098039,36.8421052631579,-21.155830753354,-39.2652925531915,-3.52696078431374,20,2000,below zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,HUBS,266,14,51,8,51,41,8,41,15.6862745098039,19.5121951219512,-3.8259206121473,-7.57697947214076,-1.15757350991677,19,2000,below zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,TOP_LOCI,266,14,51,8,51,51,11,51,15.6862745098039,21.5686274509804,-5.88235294117647,-15.0116821140903,4.5292301793847,21,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,UNION,DISCOVERY_U,266,14,52,9,52,35,9,35,17.3076923076923,25.7142857142857,-8.40659340659341,-18.425191611667,1.96119973413094,20,2000,contains zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,UNION,HUBS_U,266,14,52,9,52,71,8,71,17.3076923076923,11.2676056338028,6.04008667388949,1.43064722163083,12.2995182921654,21,2000,above zero
+Paired contrast,PheWeb 411.4,Adjusted lead-sign concordance,Positive yield,UNION,TOP_LOCI_U,266,14,52,9,52,96,11,96,17.3076923076923,11.4583333333333,5.84935897435897,0.251971158833905,12.6380589353451,20,2000,above zero
+Paired contrast,PheWeb 411.4,Colocalisation,Coverage,LOCUS_HUBS,DISCOVERY,266,19,51,10,19,19,7,19,52.6315789473684,36.8421052631579,15.7894736842105,0,41.6666666666667,11,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Coverage,LOCUS_HUBS,HUBS,266,19,51,10,19,41,10,19,52.6315789473684,52.6315789473684,0,0,0,11,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Coverage,LOCUS_HUBS,TOP_LOCI,266,19,51,10,19,51,11,19,52.6315789473684,57.8947368421053,-5.26315789473684,-22.7272727272727,23.0769230769231,11,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Coverage,UNION,DISCOVERY_U,266,19,52,12,19,35,9,19,63.1578947368421,47.3684210526316,15.7894736842105,-9.53571428571429,42.1052631578947,11,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Coverage,UNION,HUBS_U,266,19,52,12,19,71,10,19,63.1578947368421,52.6315789473684,10.5263157894737,0,20,11,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Coverage,UNION,TOP_LOCI_U,266,19,52,12,19,96,14,19,63.1578947368421,73.6842105263158,-10.5263157894737,-38.4615384615385,25,11,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Positive yield,LOCUS_HUBS,DISCOVERY,266,19,51,10,51,19,7,19,19.6078431372549,36.8421052631579,-17.234262125903,-35.4079892826696,1.43607123870281,20,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Positive yield,LOCUS_HUBS,HUBS,266,19,51,10,51,41,10,41,19.6078431372549,24.390243902439,-4.78240076518412,-9.38942238633195,-1.6824368466899,19,2000,below zero
+Paired contrast,PheWeb 411.4,Colocalisation,Positive yield,LOCUS_HUBS,TOP_LOCI,266,19,51,10,51,51,11,51,19.6078431372549,21.5686274509804,-1.96078431372549,-11.4118587160892,9.33035714285712,21,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Positive yield,UNION,DISCOVERY_U,266,19,52,12,52,35,9,35,23.0769230769231,25.7142857142857,-2.63736263736264,-15.7825240605504,10.4786189096851,20,2000,contains zero
+Paired contrast,PheWeb 411.4,Colocalisation,Positive yield,UNION,HUBS_U,266,19,52,12,52,71,10,71,23.0769230769231,14.0845070422535,8.99241603466956,3.25570768016783,14.7730672105672,21,2000,above zero
+Paired contrast,PheWeb 411.4,Colocalisation,Positive yield,UNION,TOP_LOCI_U,266,19,52,12,52,96,14,96,23.0769230769231,14.5833333333333,8.49358974358974,1.47991912917131,16.6909071598543,20,2000,above zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,DISCOVERY,266,14,51,7,14,19,6,14,50,42.8571428571429,7.14285714285715,-14.2857142857143,36.3636363636364,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,HUBS,266,14,51,7,14,41,7,14,50,50,0,0,0,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,TOP_LOCI,266,14,51,7,14,51,10,14,50,71.4285714285714,-21.4285714285714,-50,14.2857142857143,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Coverage,UNION,DISCOVERY_U,266,14,52,8,14,35,8,14,57.1428571428572,57.1428571428572,0,-28.5714285714286,30.0192307692307,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Coverage,UNION,HUBS_U,266,14,52,8,14,71,7,14,57.1428571428572,50,7.14285714285715,0,18.75,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Coverage,UNION,TOP_LOCI_U,266,14,52,8,14,96,11,14,57.1428571428572,78.5714285714286,-21.4285714285714,-50,7.69230769230769,9,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,DISCOVERY,266,14,51,7,51,19,6,19,13.7254901960784,31.5789473684211,-17.8534571723426,-29.5731292517007,-3.4310583207642,20,2000,below zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,HUBS,266,14,51,7,51,41,7,41,13.7254901960784,17.0731707317073,-3.34768053562889,-7.00734740883929,-0.928433268858801,19,2000,below zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,TOP_LOCI,266,14,51,7,51,51,10,51,13.7254901960784,19.6078431372549,-5.88235294117647,-15.1323549798684,4.26258816614419,21,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,UNION,DISCOVERY_U,266,14,52,8,52,35,8,35,15.3846153846154,22.8571428571429,-7.47252747252747,-17.3333333333333,2.3016134085213,20,2000,contains zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,UNION,HUBS_U,266,14,52,8,52,71,7,71,15.3846153846154,9.85915492957746,5.52546045503792,1.43064722163083,10.3431857301269,21,2000,above zero
+Paired contrast,PheWeb 411.4,Direction-concordant colocalisation,Positive yield,UNION,TOP_LOCI_U,266,14,52,8,52,96,11,96,15.3846153846154,11.4583333333333,3.92628205128205,-1.86517046402313,10.007452419575,20,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Coverage,LOCUS_HUBS,DISCOVERY,263,36,50,13,36,19,10,36,36.1111111111111,27.7777777777778,8.33333333333334,-8.8235294117647,30.3030303030303,18,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Coverage,LOCUS_HUBS,HUBS,263,36,50,13,36,40,11,36,36.1111111111111,30.5555555555556,5.55555555555556,0,14.2857142857143,18,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Coverage,LOCUS_HUBS,TOP_LOCI,263,36,50,13,36,51,14,36,36.1111111111111,38.8888888888889,-2.77777777777777,-19.0552995391705,12.9139784946236,18,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Coverage,UNION,DISCOVERY_U,263,36,51,16,36,35,12,36,44.4444444444444,33.3333333333333,11.1111111111111,2.62989203778677,22.2222222222222,18,2000,above zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Coverage,UNION,HUBS_U,263,36,51,16,36,69,17,36,44.4444444444444,47.2222222222222,-2.77777777777778,-18.75,10.5263157894737,18,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Coverage,UNION,TOP_LOCI_U,263,36,51,16,36,96,19,36,44.4444444444444,52.7777777777778,-8.33333333333334,-18.6082848837209,3.45135467980294,18,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Positive yield,LOCUS_HUBS,DISCOVERY,263,36,50,13,50,19,10,19,26,52.6315789473684,-26.6315789473684,-49.7760353845634,-0.908941633079562,20,2000,below zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Positive yield,LOCUS_HUBS,HUBS,263,36,50,13,50,40,11,40,26,27.5,-1.5,-8.46343873517786,3.27212045019157,19,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Positive yield,LOCUS_HUBS,TOP_LOCI,263,36,50,13,50,51,14,51,26,27.4509803921569,-1.45098039215686,-18.7963428081353,16.138623925233,21,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Positive yield,UNION,DISCOVERY_U,263,36,51,16,51,35,12,35,31.3725490196078,34.2857142857143,-2.91316526610644,-18.1561781609195,10.4550865800866,20,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Positive yield,UNION,HUBS_U,263,36,51,16,51,69,17,69,31.3725490196078,24.6376811594203,6.73486786018755,-0.581761006289309,13.3318087207746,21,2000,contains zero
+Paired contrast,FinnGen R13,Regional coronary evidence,Positive yield,UNION,TOP_LOCI_U,263,36,51,16,51,96,19,96,31.3725490196078,19.7916666666667,11.5808823529412,2.82736864773626,22.0132294050343,20,2000,above zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,DISCOVERY,263,72,50,22,72,19,11,72,30.5555555555556,15.2777777777778,15.2777777777778,2.5625,28.3783783783784,21,2000,above zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,HUBS,263,72,50,22,72,40,18,72,30.5555555555556,25,5.55555555555556,1.23456790123457,11.3234501347709,21,2000,above zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Coverage,LOCUS_HUBS,TOP_LOCI,263,72,50,22,72,51,25,72,30.5555555555556,34.7222222222222,-4.16666666666666,-20.253164556962,12.987012987013,21,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Coverage,UNION,DISCOVERY_U,263,72,51,23,72,35,17,72,31.9444444444444,23.6111111111111,8.33333333333333,-2.70362828582007,20,21,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Coverage,UNION,HUBS_U,263,72,51,23,72,69,27,72,31.9444444444444,37.5,-5.55555555555556,-13.8925438596491,1.5390625,21,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Coverage,UNION,TOP_LOCI_U,263,72,51,23,72,96,36,72,31.9444444444444,50,-18.0555555555556,-35.7169509594883,0,21,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,DISCOVERY,263,72,50,22,50,19,11,19,44,57.8947368421053,-13.8947368421053,-38.0952380952381,10.3187403993856,20,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,HUBS,263,72,50,22,50,40,18,40,44,45,-1,-8.37672760059225,5.63927678719525,19,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Positive yield,LOCUS_HUBS,TOP_LOCI,263,72,50,22,50,51,25,51,44,49.0196078431373,-5.01960784313726,-25.4501488095238,13.0663104507654,21,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Positive yield,UNION,DISCOVERY_U,263,72,51,23,51,35,17,35,45.0980392156863,48.5714285714286,-3.47338935574229,-19.7851142473118,12.2916521600732,20,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Positive yield,UNION,HUBS_U,263,72,51,23,51,69,27,69,45.0980392156863,39.1304347826087,5.96760443307758,-0.693300501938941,12.9991002828436,21,2000,contains zero
+Paired contrast,FinnGen R13,Nominal lead-sign concordance,Positive yield,UNION,TOP_LOCI_U,263,72,51,23,51,96,36,96,45.0980392156863,37.5,7.59803921568628,-3.048218372017,18.6287504692599,20,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,DISCOVERY,263,28,50,12,28,19,10,28,42.8571428571429,35.7142857142857,7.14285714285714,-17.2567733990148,34.2906403940887,17,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,HUBS,263,28,50,12,28,40,10,28,42.8571428571429,35.7142857142857,7.14285714285714,0,20,17,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Coverage,LOCUS_HUBS,TOP_LOCI,263,28,50,12,28,51,17,28,42.8571428571429,60.7142857142857,-17.8571428571429,-40.7567049808429,9.38256048387093,17,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Coverage,UNION,DISCOVERY_U,263,28,51,15,28,35,13,28,53.5714285714286,46.4285714285714,7.14285714285714,-7.1494708994709,20,17,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Coverage,UNION,HUBS_U,263,28,51,15,28,69,14,28,53.5714285714286,50,3.57142857142857,-16.6666666666667,20.6896551724138,17,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Coverage,UNION,TOP_LOCI_U,263,28,51,15,28,96,19,28,53.5714285714286,67.8571428571429,-14.2857142857143,-32.0035714285714,0,17,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,DISCOVERY,263,28,50,12,50,19,10,19,24,52.6315789473684,-28.6315789473684,-50.0045787545788,-4.40426567188388,20,2000,below zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,HUBS,263,28,50,12,50,40,10,40,24,25,-1,-6.88069363069363,5.47849917999236,19,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Positive yield,LOCUS_HUBS,TOP_LOCI,263,28,50,12,50,51,17,51,24,33.3333333333333,-9.33333333333334,-25.5300747813726,6.45746835510416,21,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Positive yield,UNION,DISCOVERY_U,263,28,51,15,51,35,13,35,29.4117647058824,37.1428571428572,-7.73109243697479,-22.9178240740741,4.81536606940593,20,2000,contains zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Positive yield,UNION,HUBS_U,263,28,51,15,51,69,14,69,29.4117647058824,20.2898550724638,9.12190963341858,1.35471363686718,17.1278801843318,21,2000,above zero
+Paired contrast,FinnGen R13,Adjusted lead-sign concordance,Positive yield,UNION,TOP_LOCI_U,263,28,51,15,51,96,19,96,29.4117647058824,19.7916666666667,9.62009803921568,2.06198331650021,18.519772189985,20,2000,above zero
+Paired contrast,FinnGen R13,Colocalisation,Coverage,LOCUS_HUBS,DISCOVERY,263,18,50,10,18,19,7,18,55.5555555555556,38.8888888888889,16.6666666666667,-11.7647058823529,47.4342105263154,13,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Coverage,LOCUS_HUBS,HUBS,263,18,50,10,18,40,8,18,55.5555555555556,44.4444444444444,11.1111111111111,0,30.7692307692308,13,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Coverage,LOCUS_HUBS,TOP_LOCI,263,18,50,10,18,51,12,18,55.5555555555556,66.6666666666667,-11.1111111111111,-33.3333333333333,10.0131578947368,13,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Coverage,UNION,DISCOVERY_U,263,18,51,11,18,35,8,18,61.1111111111111,44.4444444444444,16.6666666666667,0,31.2582236842105,13,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Coverage,UNION,HUBS_U,263,18,51,11,18,69,11,18,61.1111111111111,61.1111111111111,0,-31.25,23.8095238095238,13,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Coverage,UNION,TOP_LOCI_U,263,18,51,11,18,96,13,18,61.1111111111111,72.2222222222222,-11.1111111111111,-37.5,9.52380952380952,13,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Positive yield,LOCUS_HUBS,DISCOVERY,263,18,50,10,50,19,7,19,20,36.8421052631579,-16.8421052631579,-35.9657894736842,7.53367248062015,20,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Positive yield,LOCUS_HUBS,HUBS,263,18,50,10,50,40,8,40,20,20,0,-6.98496240601504,6.2639553429027,19,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Positive yield,LOCUS_HUBS,TOP_LOCI,263,18,50,10,50,51,12,51,20,23.5294117647059,-3.52941176470588,-15.545959280377,9.71147830639356,21,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Positive yield,UNION,DISCOVERY_U,263,18,51,11,51,35,8,35,21.5686274509804,22.8571428571429,-1.28851540616246,-14.3135586635587,9.78756980278504,20,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Positive yield,UNION,HUBS_U,263,18,51,11,51,69,11,69,21.5686274509804,15.9420289855072,5.62659846547315,-2.61058596231895,12.2437109516029,21,2000,contains zero
+Paired contrast,FinnGen R13,Colocalisation,Positive yield,UNION,TOP_LOCI_U,263,18,51,11,51,96,13,96,21.5686274509804,13.5416666666667,8.02696078431373,-0.2040907597386,17.9537800059063,20,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,DISCOVERY,263,15,50,8,15,19,6,15,53.3333333333333,40,13.3333333333333,-15.7894736842105,50,12,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,HUBS,263,15,50,8,15,40,6,15,53.3333333333333,40,13.3333333333333,0,35.7142857142857,12,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Coverage,LOCUS_HUBS,TOP_LOCI,263,15,50,8,15,51,11,15,53.3333333333333,73.3333333333333,-20,-42.8571428571429,8.33333333333333,12,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Coverage,UNION,DISCOVERY_U,263,15,51,8,15,35,7,15,53.3333333333333,46.6666666666667,6.66666666666667,0,23.0769230769231,12,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Coverage,UNION,HUBS_U,263,15,51,8,15,69,9,15,53.3333333333333,60,-6.66666666666666,-41.6666666666667,17.6470588235294,12,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Coverage,UNION,TOP_LOCI_U,263,15,51,8,15,96,11,15,53.3333333333333,73.3333333333333,-20,-46.1538461538462,0,12,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,DISCOVERY,263,15,50,8,50,19,6,19,16,31.5789473684211,-15.5789473684211,-35.0026595744681,7.50626899696045,20,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,HUBS,263,15,50,8,50,40,6,40,16,15,1,-5.36632270168856,7.5033406877858,19,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Positive yield,LOCUS_HUBS,TOP_LOCI,263,15,50,8,50,51,11,51,16,21.5686274509804,-5.56862745098039,-16.0688405797101,7.07262300039498,21,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Positive yield,UNION,DISCOVERY_U,263,15,51,8,51,35,7,35,15.6862745098039,20,-4.31372549019608,-14.2742272615359,4.69292680689738,20,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Positive yield,UNION,HUBS_U,263,15,51,8,51,69,9,69,15.6862745098039,13.0434782608696,2.64279624893436,-5.05160136555599,10.1494648525725,21,2000,contains zero
+Paired contrast,FinnGen R13,Direction-concordant colocalisation,Positive yield,UNION,TOP_LOCI_U,263,15,51,8,51,96,11,96,15.6862745098039,11.4583333333333,4.22794117647059,-3.16354875283447,14.5847917655434,20,2000,contains zero

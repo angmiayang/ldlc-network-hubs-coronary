@@ -1,0 +1,7 @@
+analysis_class	count_definition	centrality	connected_genes	mapped_genes	contributing_genes	contributing_chromosomes	spearman_rho	ci_low	ci_high	valid_bootstrap_draws	requested_draws	seed
+"secondary exploratory"	"all_linked"	"degree"	469	468	468	22	0.642051619532085	0.583561606144806	0.695989121320618	2000	2000	43042
+"secondary exploratory"	"all_linked"	"betweenness"	469	468	468	22	0.531749139807103	0.451087942210185	0.594014653931299	2000	2000	43042
+"secondary exploratory"	"all_linked"	"harmonic_closeness"	469	468	468	22	0.673754442925692	0.621053660083924	0.724685824616142	2000	2000	43042
+"secondary exploratory"	"exclude_broad"	"degree"	469	468	468	22	0.633987068446814	0.571731450949976	0.694115109830294	2000	2000	43042
+"secondary exploratory"	"exclude_broad"	"betweenness"	469	468	468	22	0.482679739830495	0.402202579927197	0.549951796419773	2000	2000	43042
+"secondary exploratory"	"exclude_broad"	"harmonic_closeness"	469	468	468	22	0.685066553537922	0.63586151692576	0.736473410485534	2000	2000	43042

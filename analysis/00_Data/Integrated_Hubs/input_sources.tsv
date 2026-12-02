@@ -1,0 +1,9 @@
+input_id	filename	url	release
+magma_eur	magma_g1000_eur.zip	https://vu.data.surf.nl/index.php/s/VZNByNwpD8qqINe/download	MAGMA 1000 Genomes Phase 3 European GRCh37
+mashr	mashr_eqtl.tar	https://zenodo.org/records/3518299/files/mashr_eqtl.tar	GTEx v8 MASHR expression weights and covariances
+gencode_lift37	gencode.v49lift37.annotation.gtf.gz	https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_49/GRCh37_mapping/gencode.v49lift37.annotation.gtf.gz	GENCODE v49 comprehensive GRCh37 backmap
+reverse_chain	hg38ToHg19.over.chain.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToHg19.over.chain.gz	UCSC hg38 to hg19 primary coordinate chain
+gtex_tpm	GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz	https://storage.googleapis.com/adult-gtex/bulk-gex/v8/rna-seq/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz	GTEx Analysis V8 public median gene expression by tissue
+reactome98	Ensembl2Reactome_All_Levels.v98.txt	https://download.reactome.org/98/Ensembl2Reactome_All_Levels.txt	Reactome v98 all-level Ensembl pathway relationships
+gencode_ucsc_coords	wgEncodeGencodeCompV49lift37.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/wgEncodeGencodeCompV49lift37.txt.gz	UCSC GENCODE Comprehensive V49lift37 transcript coordinates
+gencode_ucsc_attrs	wgEncodeGencodeAttrsV49lift37.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/wgEncodeGencodeAttrsV49lift37.txt.gz	UCSC GENCODE V49lift37 transcript and gene attributes

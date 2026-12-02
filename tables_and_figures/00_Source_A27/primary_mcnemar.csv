@@ -1,0 +1,11 @@
+Exact paired comparison for PheWeb regional coronary coverage
+Scope,Primary HUBS minus DISCOVERY comparison for regional-positive loci in the full PheWeb set at ±500 kb.
+Data source,"GLGC 2021 European LDL-C excluding UK Biobank, download verified 2026-11-25 UTC."
+Data source,"UKB-TOPMed PheWeb coronary atherosclerosis (phecode 411.4), download verified 2026-11-26 UTC."
+Data source,"Human STRING v12.0 association scores and preferred protein names, download verified 2026-11-26 UTC."
+Abbreviations,LDL-C = low-density lipoprotein cholesterol.
+Intervals,"Unadjusted 95% percentile intervals from 2,000 paired chromosome-block resamples (seed 43042, type 7 quantiles)."
+Exact test,Two-sided exact McNemar test uses the discordant pairs. The Newcombe method 10 interval estimates the paired proportion difference.
+
+Coronary cohort,Assessable set,Window half-width in kilobases,Test shortlist,Reference shortlist,Assessable loci,Positive loci,Covered by both lists,Covered by test list only,Covered by reference list only,Covered by neither list,Test list covered positives,Reference list covered positives,Coverage difference in percentage points,Two-sided exact McNemar P value,Newcombe method 10 lower 95% limit,Newcombe method 10 upper 95% limit,Paired bootstrap lower 95% limit,Paired bootstrap upper 95% limit,Valid bootstrap draws
+PheWeb 411.4,Full assessable set,500,HUBS,DISCOVERY,266,14,5,2,2,5,7,7,0,1,-27.7302569882505,27.7302569882505,-25,30.0192307692307,2000

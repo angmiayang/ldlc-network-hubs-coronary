@@ -1,0 +1,33 @@
+package:
+  name: ejmhg-ldsc
+  version: '3.0.1'
+
+source:
+  url: https://codeload.github.com/CBIIT/ldsc/tar.gz/6c673952cee74bd5c57aef1555a03b1c015399a0
+  fn: ldsc-6c67395.tar.gz
+  sha256: 9b3f0c26c181fdcd5c668183fa5ef6f4d0df28a371831f49f1b6254402ce2321
+
+build:
+  number: 0
+  script:
+    - mkdir -p "$PREFIX/bin" "$SP_DIR"
+    - cp -R ldscore "$SP_DIR/"
+    - install -m 755 ldsc.py munge_sumstats.py "$PREFIX/bin/"
+
+requirements:
+  host:
+    - python =3.11
+  run:
+    - python =3.11
+    - numpy =1.26
+    - pandas =1.5
+    - scipy =1.11
+    - bitarray
+    - pybedtools
+    - pysam =0.22
+    - six
+
+about:
+  home: https://github.com/CBIIT/ldsc
+  license: GPL-3.0-only
+  license_file: LICENSE

@@ -1,0 +1,5 @@
+reference	count_definition	hubs_median_pmids	hubs_mapped_genes	draws	valid_draws	below	equal	min_mapped_genes	median_mapped_genes	max_mapped_genes	midrank_percentile
+"uniform"	"all_linked"	627	53	10000	10000	10000	0	52	53	53	100
+"uniform"	"exclude_broad"	563	53	10000	10000	10000	0	52	53	53	100
+"exact_matched"	"all_linked"	627	53	10000	10000	8808	693	53	53	53	91.545
+"exact_matched"	"exclude_broad"	563	53	10000	10000	5877	1975	53	53	53	68.645
